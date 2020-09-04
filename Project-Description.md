@@ -1,0 +1,1 @@
+The product will be a job board/collaboration website where people looking for projects to be completed or someone to help with a project. The originator will then open up the job for bids and decide which proposal best fits their needs. The winning bid will then be able to submit progress reports to the customer to keep them apprised of the rate of completion. 

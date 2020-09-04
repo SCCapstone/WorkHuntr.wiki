@@ -16,7 +16,7 @@
 * Phone: (803) 374-0749
 * Email: jah18@email.sc.edu
 * Role: Repo Master
-## Re
+## Matthew "Re" Re
 * Phone: (803) 609-6777
 * Email: mjre@email.sc.edu
 * Role: Tester, Challenger

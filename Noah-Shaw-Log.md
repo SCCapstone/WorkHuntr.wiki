@@ -1,8 +1,8 @@
-# August 21st
-I determined the rest of the group members along with Timothy and agreed on the project idea.
+# September 4th
+I started my personal log and completed the Team Organization Wiki.
 
 # August 28th
 I attended our first team meeting where I recommended that we create a web application using Django. I also recommended the Google style guide for Python and discussed some of the base requirements of our application.
 
-# September 4th
-I started my personal log and completed the Team Organization Wiki.
+# August 21st
+I determined the rest of the group members along with Timothy and agreed on the project idea.

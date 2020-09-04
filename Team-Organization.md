@@ -21,6 +21,6 @@
 * Email: mjre@email.sc.edu
 * Role: Tester, Challenger
 ## Angel Nguyen
-* Phone:
-* Email:
+* Phone: (803) 477-8353
+* Email: tienn@email.sc.edu
 * Role: Researcher

@@ -4,7 +4,7 @@
 * Our minimum frequency for message checking is **at least once a day (every 24 hours)**.
 
 # Team Member Contact Information
-## Timothy Bollman
+## Timothy Bollman *Manager*
 * Phone: (660) 251-1942
 * Email: tbollman@email.sc.edu
 * Role: Manager, Pessimist

@@ -1,4 +1,4 @@
-> > > * Week 1 Goals: Find a group****
+> > > * Week 1 Goals: Find a group
 * Week 1: Determine group members and get a rough idea going of the project that we'll be working on
 
 > > > * Week 2 Goals: Start reviewing Python

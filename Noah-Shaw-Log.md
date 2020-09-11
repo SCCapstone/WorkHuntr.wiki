@@ -1,3 +1,6 @@
+# September 11th
+
+
 # September 4th
 I started my personal log and completed the Team Organization Wiki.
 

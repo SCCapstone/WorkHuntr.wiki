@@ -1,1 +1,1 @@
-![](<img src="https://github.com/SCCapstone/GiantNerds/issues/4#issuecomment-691251390"/>)
+ 

@@ -1,5 +1,5 @@
 # September 11th
-
+I helped Justin and Re upload their user personas to their respective Wiki pages and created some user stories.
 
 # September 4th
 I started my personal log and completed the Team Organization Wiki.

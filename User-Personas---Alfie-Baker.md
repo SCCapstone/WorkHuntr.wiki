@@ -1,1 +1,1 @@
-![](https://github.com/SCCapstone/GiantNerds/issues/4#issuecomment-691254694)[Here](https://github.com/SCCapstone/GiantNerds/blob/master/User_Persona_Alfie.pdf)
+![](https://user-images.githubusercontent.com/69985820/92961440-3ce45200-f43d-11ea-8777-423d3fb355c1.png)[Here](https://github.com/SCCapstone/GiantNerds/blob/master/User_Persona_Alfie.pdf)

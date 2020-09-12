@@ -1,1 +1,1 @@
-![](https://github.com/SCCapstone/GiantNerds/issues/4#issuecomment-691445920)
+![](https://user-images.githubusercontent.com/47295560/92991357-558e4f80-f4b1-11ea-9cea-71e12e3fd8a2.png)

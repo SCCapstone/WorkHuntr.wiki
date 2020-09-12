@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1flUZ_gA-BdXn2LQWtnvX6glNec8J1GoR/view?usp=sharing)
+![](https://github.com/SCCapstone/GiantNerds/issues/4#issuecomment-691445920)

@@ -1,1 +1,0 @@
-(https://github.com/SCCapstone/GiantNerds/blob/master/User_Persona_Alfie.pdf)

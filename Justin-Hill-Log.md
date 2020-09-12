@@ -1,5 +1,8 @@
 Personal Log Information
 
+8/28/20
+Participated in group meeting, completed persona Christina Smith, uploaded completed task to gitHub
+
 8/28/20 - 9/4/20:
 I participated in 1st Team Meeting, I researched Django framework for Python web app development, I posted persona examples to git repo
 

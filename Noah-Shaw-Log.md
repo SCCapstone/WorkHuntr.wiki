@@ -1,3 +1,6 @@
+# September 18th
+I brainstormed what screens we would need in our web app and listed the requirements of each page in the Design Wiki page. I then conversed with the rest of the group to see if any requirements or screens needed to be added or removed.
+
 # September 11th
 I helped Justin and Re upload their user personas to their respective Wiki pages and created some user stories.
 

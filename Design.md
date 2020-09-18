@@ -23,13 +23,13 @@
 3. Forgot Password
 * Ask for email
 * Submit button
-4. Dashboard -> Re
+4. Dashboard
 _Links to:_
 * Profile
 * Current Jobs
 * Progress Tracker
 * Inbox (for the messaging system)
-5. Profile -> Re
+5. Profile
 * Profile picture
 * Resume
 * Demographic Information
@@ -41,7 +41,7 @@ _Links to:_
 * Search feature
 * List of jobs - requirements/type/etc.
 * Rating of poster/bidders - out of 5 stars and if clicked on links to their profile showing comments from previous jobs
-7. Progress Tracker
+7. Progress Tracker - Timothy
 * Lists different projects you are working on/have someone working on
 * Each has a visual progress bar (set milestones like in preplanning, design, development, testing, etc.)
 8. Inbox

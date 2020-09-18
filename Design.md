@@ -1,4 +1,10 @@
-# Pages
+# WorkHuntr
+## Color Scheme
+* Background: Light blue
+* Accents: Beige
+* Text: Black
+* Logo
+## Pages
 1. Login
 * Username/password fields
 * Logo/color scheme

@@ -19,13 +19,16 @@
 * Sex
 * Email/password
 * Username
-2. Dashboard
+3. Forgot password
+* Ask for email
+* Submit button
+4. Dashboard
 _Links to:_
 * Profile
 * Current Jobs
 * Progress Tracker
 * Inbox (for the messaging system)
-3. Profile
+5. Profile
 * Profile picture
 * Resume
 * Demographic Information
@@ -33,18 +36,18 @@ _Links to:_
 * Rating - show comments here
 * Work history
 * Work samples if applicable
-4. Current Jobs
+6. Current Jobs
 * Search feature
 * List of jobs - requirements/type/etc.
 * Rating of poster/bidders - out of 5 stars and if clicked on links to their profile showing comments from previous jobs
-5. Progress Tracker
+7. Progress Tracker
 * Lists different projects you are working on/have someone working on
 * Each has a visual progress bar (set milestones like in preplanning, design, development, testing, etc.)
-6. Inbox
+8. Inbox
 * Typical inbox
 * List as different conversations with different people
 * Show contact info of person/latest message
-7. Payment
+9. Payment
 * Card information
 * Price
 * Information on the project

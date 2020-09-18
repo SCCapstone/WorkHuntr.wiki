@@ -1,0 +1,33 @@
+# Pages
+1. Login
+* Username/password fields
+* Logo/color scheme
+2. Dashboard
+_Links to:_
+* Profile
+* Current Jobs
+* Progress Tracker
+* Inbox (for the messaging system)
+3. Profile
+* Profile picture
+* Resume
+* Demographic Information
+* Skills (tags like Python, Django, etc.)
+* Rating - show comments here
+* Work history
+* Work samples if applicable
+4. Current Jobs
+* Search feature
+* List of jobs - requirements/type/etc.
+* Rating of poster/bidders - out of 5 stars and if clicked on links to their profile showing comments from previous jobs
+5. Progress Tracker
+* Lists different projects you are working on/have someone working on
+* Each has a visual progress bar (set milestones like in preplanning, design, development, testing, etc.)
+6. Inbox
+* Typical inbox
+* List as different conversations with different people
+* Show contact info of person/latest message
+7. Payment
+* Card information
+* Price
+* Information on the project

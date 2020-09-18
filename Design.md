@@ -1,7 +1,7 @@
 # WorkHuntr
 ## Color Scheme
-* Background: Light blue
-* Accents: Beige
+* Background: Light blue (#8fbdc7)
+* Accents: Beige (#e3d6ab)
 * Text: Black
 * Logo
 ## Pages

@@ -5,6 +5,7 @@
 * Text: Black
 * Logo
 ## Pages
+**Add a "Triple Bar" icon to each page where the user can navigate to different pages**
 1. Login
 * Username/password fields
 * Logo/color scheme

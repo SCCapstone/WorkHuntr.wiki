@@ -37,11 +37,11 @@ _Links to:_
 * Rating - show comments here
 * Work history
 * Work samples if applicable
-6. Current Jobs
+6. Current Jobs (Timothy)
 * Search feature
 * List of jobs - requirements/type/etc.
 * Rating of poster/bidders - out of 5 stars and if clicked on links to their profile showing comments from previous jobs
-7. Progress Tracker - Timothy
+7. Progress Tracker (Timothy)
 * Lists different projects you are working on/have someone working on
 * Each has a visual progress bar (set milestones like in preplanning, design, development, testing, etc.)
 8. Inbox

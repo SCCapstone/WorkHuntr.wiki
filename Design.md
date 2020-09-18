@@ -23,8 +23,8 @@
 3. Forgot Password
 * Ask for email
 * Submit button
-4. Dashboard(Justin)
-_Links to:_
+4. Dashboard
+_Links to:_(Justin)
 * Profile
 * Current Jobs
 * Progress Tracker

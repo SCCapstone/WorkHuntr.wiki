@@ -6,12 +6,12 @@
 * Logo
 ## Pages
 **Add a "Triple Bar" icon to each page where the user can navigate to different pages**
-1. Login
+1. Login (Angel)
 * Username/password fields
 * Logo/color scheme
 * Create account
 * Forgot password
-2. Create Account
+2. Create Account (Angel)
 * Hunter vs huntee
 * Name
 * Birthdate

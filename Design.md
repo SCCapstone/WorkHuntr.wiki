@@ -10,7 +10,7 @@
 * Logo/color scheme
 * Create account
 * Forgot password
-2. Create account
+2. Create Account
 * Hunter vs huntee
 * Name
 * Birthdate
@@ -19,7 +19,7 @@
 * Sex
 * Email/password
 * Username
-3. Forgot password
+3. Forgot Password
 * Ask for email
 * Submit button
 4. Dashboard

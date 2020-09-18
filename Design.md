@@ -8,6 +8,17 @@
 1. Login
 * Username/password fields
 * Logo/color scheme
+* Create account
+* Forgot password
+2. Create account
+* Hunter vs huntee
+* Name
+* Birthdate
+* Company
+* Title
+* Sex
+* Email/password
+* Username
 2. Dashboard
 _Links to:_
 * Profile

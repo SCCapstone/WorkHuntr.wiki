@@ -23,13 +23,13 @@
 3. Forgot Password
 * Ask for email
 * Submit button
-4. Dashboard
+4. Dashboard -> Re
 _Links to:_
 * Profile
 * Current Jobs
 * Progress Tracker
 * Inbox (for the messaging system)
-5. Profile
+5. Profile -> Re
 * Profile picture
 * Resume
 * Demographic Information

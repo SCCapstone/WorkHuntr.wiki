@@ -1,3 +1,5 @@
+Week of September 14 - This week I spent some time learning Python. During our weekly meeting, I researched names for our website, and secured the domain once we we found one as a group which we liked. I also created a number of sample logos. I began working on design templates for a number of key pages for our site using the JustInMind application. 
+
 Week of September 6 - This week I created one our group's three personas, focusing on the client who would potentially be searching for help. 
 
 Week of August 31 - This week I began learning some Python code as well as reviewing HTML, CSS, and JavaScript. I also created a list of base requirements to meet minimum viable product and worked with the team to revise the list. 

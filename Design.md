@@ -20,7 +20,7 @@
 * Sex
 * Email/password
 * Username
-3. Forgot Password
+3. Forgot Password (Angel)
 * Ask for email
 * Submit button
 4. Dashboard

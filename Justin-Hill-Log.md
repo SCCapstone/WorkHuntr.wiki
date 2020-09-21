@@ -1,6 +1,6 @@
 **Personal Log Information**
 
-9/12/20 - 9/18/20
+**9/12/20 - 9/18/20**
 Participated in group meeting, decided on color scheme for application screens, downloaded prototype application Justinmind, watched Justinmind tutorials to become more familiar with the application, assigned dashboard screen for Design Milestone
 
 **9/5/20 - 9/11/20**

@@ -6,3 +6,6 @@ Looked into python framework like Django, Flask and CherryPi. Review google doc 
 
 # Week of Sept. 7 - 11:
 Started looking to video about using python on Django. Work on user stories. 
+
+# Week of Sept. 14 - 18:
+Meet up with the group and help contribute to the list of screen that would be our end goal website screen. Will be doing the login screen and create account screen.

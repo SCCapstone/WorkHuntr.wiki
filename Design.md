@@ -1,4 +1,4 @@
-# WorkHuntr ![](https://drive.google.com/file/d/1e0Bu5jaUmYTRXEmicJV5L0I6LKslCrih/view?usp=sharing)
+![Dashboard](https://github.com/SCCapstone/GiantNerds/blob/master/Dashboard.png?raw=true)# WorkHuntr ![](https://drive.google.com/file/d/1e0Bu5jaUmYTRXEmicJV5L0I6LKslCrih/view?usp=sharing)
 ## Color Scheme
 * Background: Light blue (#8fbdc7)
 * Accents: Beige (#e3d6ab)

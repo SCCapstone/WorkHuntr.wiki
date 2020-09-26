@@ -11,3 +11,9 @@
 * Week 4: Not much went on this week up until Friday. I made some progress through the python and Django courses and that's about it. On Friday, however, I helped discuss the design of the website and the name of it as well.
 
 > > > *Week 5 Goals: have the part of the site I was assigned to design finished. I was assigned to do the profile page.
+* Week 5: I finished designing the profile page for the workHuntr website. Other than making the profile page, I didn't do a whole lot this week since that was my only goal.
+
+> > > *Week 6 Goals: Have the next lecture watched and be prepared on how to complete the next milestone by Friday.
+***
+
+***

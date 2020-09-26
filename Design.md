@@ -1,4 +1,4 @@
-![Dashboard](https://github.com/SCCapstone/GiantNerds/blob/master/Dashboard.png?raw=true)# WorkHuntr ![](https://drive.google.com/file/d/1e0Bu5jaUmYTRXEmicJV5L0I6LKslCrih/view?usp=sharing)
+![](https://github.com/SCCapstone/GiantNerds/blob/master/Profile.png?raw=true)![Dashboard](https://github.com/SCCapstone/GiantNerds/blob/master/Dashboard.png?raw=true)# WorkHuntr ![](https://drive.google.com/file/d/1e0Bu5jaUmYTRXEmicJV5L0I6LKslCrih/view?usp=sharing)
 Shown above is the dashboard screen for the workHuntr website.  The dashboard contains buttons in the center of the screen that allow the user to access current job listings, their inbox, their profile, and their progress for their current projects. The dashboard also contains a description of the workHuntr system and how the system works. There are also two buttons at the top right of the screen that allow the user to access settings and log out of the system.
 ## Color Scheme
 * Background: Light blue (#8fbdc7)

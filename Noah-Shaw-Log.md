@@ -1,3 +1,6 @@
+# September 26th
+I created the navigation bar and Inbox/Payment screens using Justinmind. I discussed with the group on Friday what changes and additions needed to be made before we submit on Sunday.
+
 # September 18th
 I brainstormed what screens we would need in our web app and listed the requirements of each screen in the Design Wiki page. I then conversed with the rest of the group to see if any requirements or screens needed to be added or removed.
 

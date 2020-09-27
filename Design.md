@@ -22,6 +22,10 @@ Shown above is the profile screen for the workHuntr website. The profile is wher
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Dashboard.png?raw=true)
 
 Shown above is the dashboard screen for the workHuntr website.  The dashboard contains buttons in the center of the screen that allow the user to access current job listings, their inbox, their profile, and their progress for their current projects. The dashboard also contains a description of the workHuntr system and how the system works. There are also two buttons at the top right of the screen that allow the user to access settings and log out of the system.
+
+# Inbox
+![](file:///C:/Users/noahs/OneDrive/Documents/School/Fall%202020/CSCE%20490/Design%20Images/Inbox.png)
+
 ## Color Scheme
 * Background: Light blue (#8fbdc7)
 * Accents: Beige (#e3d6ab)

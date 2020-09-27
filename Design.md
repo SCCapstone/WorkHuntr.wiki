@@ -1,11 +1,17 @@
 # Login
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Design_Login.PNG?raw=true)
 
-# Login
+The login screen is where the user can log in to access their personal information such as profile and progress tracker. The login screen has two fields that are required to be able to click on the submit , the username and password. In addition, there are two texts that are buttons that would lead to the forget password and help screen, respectively. 
+
+# Forget password
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Design_forget.PNG?raw=true)
 
-# Login
+
+
+# Create Account
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Design_create.PNG?raw=true)
+
+
 
 # Profile
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Profile.png?raw=true)

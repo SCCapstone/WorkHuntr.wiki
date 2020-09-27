@@ -1,5 +1,5 @@
 # Login
-![](https://github.com/SCCapstone/GiantNerds/blob/master/Design_Login.png?raw=true)
+![](https://github.com/SCCapstone/GiantNerds/blob/master/Design_Login.PNG?raw=true)
 # Profile
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Profile.png?raw=true)
 

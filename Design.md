@@ -1,17 +1,17 @@
 # Login
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Design_Login.PNG?raw=true)
 
-The login screen is where the user can log in to access their personal information such as profile and progress tracker. The login screen has two fields that are required to be able to click on the submit , the username and password. In addition, there are two texts that are buttons that would lead to the forget password and help screen, respectively. 
+The login screen is where the user can log in to access their personal information such as profile and progress tracker. The login screen has two fields that are required to be able to click on the submit button, the username and password. The submit button, will either refresh the page if username/password is wrong, or if everything is fine it will go to the dashboard. In addition, there are two texts that are buttons that would lead to the forget password and help screen, respectively. Lastly, at the center bottom, is a create account button that would link the user to the create account screen.
 
 # Forget password
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Design_forget.PNG?raw=true)
 
-
+The forget password screen can only be access if the user click on any button that indict that they have forgotten their password. The screen simply will ask for the user email and have fill bar for them. Lastly, a submit button that would submit there information and send them a code to reset password.
 
 # Create Account
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Design_create.PNG?raw=true)
 
-
+The create account screen is mainly fill bar with information prompt for the user. The more unique feature is the hunter vs huntee, the bottom will start out with white background and whichever the user chose will change the background to the website color scheme beige. 
 
 # Profile
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Profile.png?raw=true)

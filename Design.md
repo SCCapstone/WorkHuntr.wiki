@@ -46,7 +46,8 @@ Shown above is the profile screen for the workHuntr website. The profile is wher
 * Background: White
 * Accents: Blue (#8fbdc7) and Beige (#e3d6ab)
 * Text: Black
-* Logo
+
+## Logo
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Logo.png)
 
 ## Pages Brainstorming and Assignments

@@ -9,3 +9,6 @@ Started looking to video about using python on Django. Work on user stories.
 
 # Week of Sept. 14 - 18:
 Meet up with the group and help contribute to the list of screen that would be our end goal website screen. Will be doing the login screen, create account screen, and forget password screen.
+
+# Week of Sept. 21 - 25:
+Meet up with the group to discuss any changes that need to be made with the screen created. Make adjustment to the screen as a request from teammate and then did the write up about the screen on the design wiki page.

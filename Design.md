@@ -47,6 +47,7 @@ Shown above is the profile screen for the workHuntr website. The profile is wher
 * Accents: Blue (#8fbdc7) and Beige (#e3d6ab)
 * Text: Black
 * Logo
+![](https://github.com/SCCapstone/GiantNerds/blob/master/Logo.png)
 
 ## Pages Brainstorming and Assignments
 **Add a "Triple Bar" icon to each page where the user can navigate to different pages**

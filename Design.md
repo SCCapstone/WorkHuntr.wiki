@@ -19,6 +19,9 @@ The create account screen is mainly filled with an information prompt for the us
 Shown above is the dashboard screen for the workHuntr website.  The dashboard contains buttons in the center of the screen that allows the user to access current job listings, their inbox, their profile, and their progress for their current projects. The dashboard also contains a description of the workHuntr system and how the system works. There are also two buttons at the top right of the screen that allows the user to access settings and log out of the system.
 
 # Current Listings
+![](https://github.com/SCCapstone/GiantNerds/blob/master/Current%20Jobs.png)
+
+The current listings screen can be navigated to by clicking its respective button on the dashboard or on the navigation bar at the top. On the current listings screen, a user can view other listings that are in need of help under "Hunted" and bid to work on them. They can also post, modify, and remove projects that they need help with under "Hunting" and view completed projects under "Completed". Under completed projects, a user can "Review" finished projects where they will be taken to the payment screen for the respective project.
 
 # Payment
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Payment.png)
@@ -30,7 +33,9 @@ The payment screen for a project will be shown after a user moves the progress b
 The inbox screen can be navigated to by clicking its respective button on the dashboard or on the navigation bar at the top. On the inbox screen, a user can navigate to the other screens using the navigation bar on the top, search for messages by contact name or message, see their previous conversations, and begin new messages by inputting their text in the text field and pressing Enter. If the user searches for a contact that they have not previously messaged, the search feature will find the desired person's contact info and begin a new conversation with them.
 
 # Progress Tracker
+![](https://github.com/SCCapstone/GiantNerds/blob/master/Progress%20Tracker.png)
 
+The progress tracker screen can be navigated to by clicking "Progress Tracker" on the navigation bar at the top. On the progress tracker screen, a user can navigate to the other screen using the navigation bar on the top and can view a large progress bar with defined milestones for projects that they have posted or are working on. If the user is working on the project, they can log their progress at the bottom of the screen where their employer can see it on their end. If the user wants to see the progress on different projects, they can click the project's title and a drop-down will appear allowing them to switch to different projects.
 
 # Profile
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Profile.png)

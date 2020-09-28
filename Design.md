@@ -48,7 +48,7 @@ Shown above is the profile screen for the workHuntr website. The profile is wher
 * Text: Black
 * Logo
 
-## Pages
+## Pages Brainstorming and Assignments
 **Add a "Triple Bar" icon to each page where the user can navigate to different pages**
 1. Login (Angel)
 * Username/password fields

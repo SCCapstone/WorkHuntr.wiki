@@ -1,4 +1,7 @@
-**Personal Log Information**
+**Personal Log Information**  
+
+**9/26/20 - 10/2/20**  
+I participated in weekly group meeting via discord, we decided on how we were going to split the requirements, I started on the requirements documented and completed requirements for the Dashboard screen, I started on Django tutorial and made a mock web application, I began research on common Python libraries for web app development
 
 **9/19/20 - 9/25/20**
 I participated in weekly group meeting via discord, I completed the dashboard screen for the design milestone using Justinmind, I uploaded the dashboard screen to GitHub Design Wiki page in repository, I completed the dashboard summary on the Design Wiki page in repository, worked on Python self-development

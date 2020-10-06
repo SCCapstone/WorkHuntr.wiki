@@ -14,6 +14,6 @@
 * Week 5: I finished designing the profile page for the workHuntr website. Other than making the profile page, I didn't do a whole lot this week since that was my only goal.
 
 > > > *Week 6 Goals: Have the next lecture watched and be prepared on how to complete the next milestone by Friday.
-***
+* Week 6: In the meeting on Friday, there wasn't much going on as we just outlined what needed to be done for week 7. For the most part, I did not do anything this week but outline what to prepare by next Friday
 
-***
+> > > *Week 7 Goals: By Friday have the python/django website ready to go to discuss with group members so we can all submit the research milestone as well as use what we found in the research milestone to prepare for the requirements milestone

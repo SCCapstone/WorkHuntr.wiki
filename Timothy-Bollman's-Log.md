@@ -1,3 +1,5 @@
+Week of September 28 - I did nothing for the project this week.
+
 Week of September 21 - This week I finished the design on the Current Listings and Progress Tracking pages. 
 
 Week of September 14 - This week I spent some time learning Python. During our weekly meeting, I researched names for our website, and secured the domain once we we found one as a group which we liked. I also created a number of sample logos. I began working on design templates for a number of key pages for our site using the JustInMind application. 

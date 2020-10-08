@@ -12,3 +12,6 @@ Meet up with the group and help contribute to the list of screen that would be o
 
 # Week of Sept. 21 - 25:
 Meet up with the group to discuss any changes that need to be made with the screen created. Make adjustment to the screen as a request from teammate and then did the write up about the screen on the design wiki page.
+
+# Week of Sept. 28 - oct. 2:
+Meet up with the group to discuss what need to be done in the upcoming week and plan for the research and requirement milestone.

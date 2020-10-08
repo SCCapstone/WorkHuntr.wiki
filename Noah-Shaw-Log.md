@@ -1,4 +1,9 @@
-# September 26th
+# October 9th
+
+# October 2nd
+I discussed with the group how we were going to format our requirements document and created my repo for my research milestone.
+
+# September 25th
 I created the navigation bar and Inbox/Payment screens using Justinmind. I wrote the descriptions for the Inbox/Payment/Current Listings/Progress Tracker screens. I discussed with the group on Friday what changes and additions needed to be made before we submit on Sunday.
 
 # September 18th

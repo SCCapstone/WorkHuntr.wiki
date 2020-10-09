@@ -83,3 +83,67 @@
 **6.6.**  The user can select from their saved payment methods and confirm the purchase to pay for a project.
 
 **6.7.**  The user can view an invoice (receipt) of the project which contains the project's title, description, huntee, and price.
+
+#  **7.0.** Inbox Screen Requirements
+
+**7.1.** The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
+
+**7.2.** The user can search their message history based on key words or by username.
+
+**7.3.** The user generates new conversation when job is hunted.
+
+**7.4.** The user can view preview the latest message from each conversation. 
+
+**7.5.** The user can click on the latest message to open the conversation and send a new message to the other user.
+
+# **8.0.** Progress Tracker Screen Requirements
+
+**8.1.** The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
+
+**8.2.** The user can select a project from a dropdown list to view the most recent progress.
+
+**8.3.** The hunter users can update progress on project based on mutually agreed upon milestones.
+
+**8.4.** The user can view previous completed milestones in a chronological timeline. 
+
+# **9.0.** Profile Screen Requirements
+
+**9.1.** The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
+
+**9.2.** The user can view the profile of themselves or others.
+
+**9.3.** The user can modify only their own profile page. 
+
+**9.4.** The user can Choose to make profile public or private.
+
+**9.5.** The user can upload updated resumes.
+
+**9.6.** The user can link to outside website to show off their previous work, i.e. Github.
+
+**9.7.** The user can view feedback from those they have previously worked with on workHuntr.
+
+# **10.0.** Modify Listing Screen Requirements
+
+**10.1.** The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
+
+**10.2.** The user can change the description of their current listing.
+
+**10.3.** The user can modify the tags assigned to their current listing.
+
+# **11.0.** Search Listing Screen Requirements
+
+**11.1.** The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
+
+**11.2.** The user can search for unassigned projects based on titles or tags assigned. 
+
+**11.3.** The user can scroll through listings based upon their searched terms. 
+
+# **12.0.** Edit Profile Screen Requirements
+
+**12.1.** The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
+
+**12.2.** The user can hover over a given element to show whether the element is editable. 
+
+**12.3.** The user can upload an image to their profile page. 
+
+**12.4.** The user can save changes to their profile. 

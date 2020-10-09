@@ -6,7 +6,7 @@
    **2.1.** The user shall have the ability to access the Profile screen.  
    **2.2.**  The user shall have the ability to access the Inbox screen.  
    **2.3.**  The user shall have the ability to access the Current Jobs screen.  
-   **2.4 .** The user shall have the ability to access the Progress Tracker Screen.  
+   **2.4.** The user shall have the ability to access the Progress Tracker Screen.  
 
 **3.** The user shall find the description of the web application on the Dashboard screen.
 

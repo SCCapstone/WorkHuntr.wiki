@@ -2,7 +2,7 @@
 I completed my Research milestone and wrote the first half of the requirements in the Requirements wiki page with the group. I created issues for the PoC Requirements listed under **1.  Login Screen Requirements**.
 
 # October 2nd
-I discussed with the group how we were going to format our requirements document and created my repo for my Research milestone.
+I discussed with the group how we were going to format our requirements document and created my [repo](https://github.com/SCCapstone/m3-noahshaw11) for my Research milestone.
 
 # September 25th
 I created the navigation bar and Inbox/Payment screens using Justinmind. I wrote the descriptions for the Inbox/Payment/Current Listings/Progress Tracker screens. I discussed with the group on Friday what changes and additions needed to be made before we submit on Sunday.

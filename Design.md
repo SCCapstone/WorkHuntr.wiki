@@ -42,6 +42,11 @@ The progress tracker screen can be navigated to by clicking "Progress Tracker" o
 
 Shown above is the profile screen for the workHuntr website. The profile is where all the information about the users is stored. It is linked via the top bar and the dashboard. Under the profile picture and the name, there is an option to tag yourself with specific skills or traits you want to make sure everyone who looks at your profile will see. While this website isn't just for computer science / related jobs, you can tag just about anything related to your job. Below the tags is a brief demographic overview so potential employers can easily see things like your age, current work, and the highest level of education. In the top right there is an option to set your profile to public, where everyone can see, or private, where only you will be able to see your profile. Below that is the button you can click in order to edit your profile. Your resume can be accessed via a button/link and so can any work samples you choose to upload. Below the work samples is a chance for you to outline your full work history. This can differ from your resume since you are worried about keeping a resume a specific length. Finally, below the work history, you get a 0-5 workHuntr rating from prior employers. You can choose to allow prior employers to submit ratings of your performance.
 
+# Edit Profile
+![](https://github.com/SCCapstone/GiantNerds/blob/master/EditProfile.png)
+
+Shown above is the edit profile screen reached by clicking on the edit profile button on the profile screen. On this page you are able to edit your demographic info, tags, profile picture, and your work history. As you move your mouse on the screen, if you hover over something editable, it will highlight green, allowing you to click on it. Once clicked on, it opens a dialogue box allowing you to type in new information (shown with the location in the demographic info). anything that isn't clickable, like the buttons for viewing a resume, are greyed out. the nav bar options are also gone, replaced by a save changes and a cancel button, allowing you to save or discard any changes. for editing the profile picture, it would also highlight, and open your file explorer for you to select a new image file.
+
 ## Color Scheme
 * Background: White
 * Accents: Blue (#8fbdc7) and Beige (#e3d6ab)

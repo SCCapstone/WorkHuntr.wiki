@@ -17,3 +17,5 @@
 * Week 6: In the meeting on Friday, there wasn't much going on as we just outlined what needed to be done for week 7. For the most part, I did not do anything this week but outline what to prepare by next Friday
 
 > > > *Week 7 Goals: By Friday have the python/django website ready to go to discuss with group members so we can all submit the research milestone as well as use what we found in the research milestone to prepare for the requirements milestone
+* Week 7: Research Milestone github repo link: https://github.com/SCCapstone/m3-Matthewjre.git
+This week I completed my website that I demonstrated for the research milestone project.

@@ -1,4 +1,4 @@
-# **1.0.**  Login Screen Requirements
+# **1.0.**  [Login Screen](https://github.com/SCCapstone/GiantNerds/blob/master/Login.png) Requirements
 
 **1.1.**  The user can log in to the web app using their chosen username and password by pressing "Submit".
 
@@ -12,11 +12,11 @@
 
 **1.6.**  When on the login screen, the user can click the different pages on the navigation bar but will be redirected back to the login screen.
 
-# **2.0.**  Forgot Password Screen Requirements
+# **2.0.**  [Forgot Password Screen](https://github.com/SCCapstone/GiantNerds/blob/master/Forgot%20Password.png) Requirements
 
 **2.1.**  The user can enter their email address, and if an account is created using that email, the password for that account will be sent to the inputted email (insecure).
 
-# **3.0.**  Create Account Screen Requirements
+# **3.0.**  [Create Account Screen](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Account.png) Requirements
 
 **3.1.**  The user can select their role "Hunter" or "Huntee" where "Hunter" is someone searching for a job and "Huntee" is an employer looking to hire someone.
 
@@ -42,7 +42,7 @@
 
 **3.12.**  When on the Create Account page, the user can click the different pages on the navigation bar but will be redirected back to the login screen.
 
-#  **4.0.**  Dashboard Screen Requirements
+#  **4.0.**  [Dashboard Screen](https://github.com/SCCapstone/GiantNerds/blob/master/Dashboard.png) Requirements
 
 **4.1.**  The user can navigate to the Dashboard screen after logging into the web app by clicking the WorkHuntr icon on the navigation bar at the top.
 
@@ -52,7 +52,7 @@
 
 **4.4.**  The user can view a description of WorkHuntr.
 
-#  **5.0.**  Current Listings Screen Requirements
+#  **5.0.**  [Current Listings Screen](https://github.com/SCCapstone/GiantNerds/blob/master/Current%20Jobs.png) Requirements
 
 **5.1.**  The user can navigate to the other core screens, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
 
@@ -68,7 +68,7 @@
 
 **5.7.**  The user can press "Review" under "Completed" to navigate to the payment screen for a particular project.
 
-#  **6.0.**  Payment Screen Requirements
+#  **6.0.**  [Payment Screen](https://github.com/SCCapstone/GiantNerds/blob/master/Payment.png) Requirements
 
 **6.1.**  The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
 
@@ -84,7 +84,7 @@
 
 **6.7.**  The user can view an invoice (receipt) of the project which contains the project's title, description, huntee, and price.
 
-#  **7.0.**  Inbox Screen Requirements
+#  **7.0.**  [Inbox Screen](https://github.com/SCCapstone/GiantNerds/blob/master/Inbox.png) Requirements
 
 **7.1.**  The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
 
@@ -96,7 +96,7 @@
 
 **7.5.**  The user can click on the latest message to open the conversation and send a new message to the other user.
 
-# **8.0.**  Progress Tracker Screen Requirements
+# **8.0.**  [Progress Tracker Screen](https://github.com/SCCapstone/GiantNerds/blob/master/Progress%20Tracker.png) Requirements
 
 **8.1.**  The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
 
@@ -106,7 +106,7 @@
 
 **8.4.**  The user can view previously completed milestones in a chronological timeline. 
 
-# **9.0.**  Profile Screen Requirements
+# **9.0.**  [Profile Screen](https://github.com/SCCapstone/GiantNerds/blob/master/Profile.png) Requirements
 
 **9.1.**  The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
 
@@ -124,7 +124,7 @@
 
 **9.8.**  The user can navigate to the Edit Profile screen by clicking "Edit Profile".
 
-# **10.0.**  Modify Listing Screen Requirements
+# **10.0.**  Modify Listing Screen Requirements (NEW - Needs Design page)
 
 **10.1.**  The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
 
@@ -132,7 +132,7 @@
 
 **10.3.**  The user can modify the tags assigned to their current listing.
 
-# **11.0.**  Search Listing Screen Requirements
+# **11.0.**  Search Listing Screen Requirements (NEW - Needs Design page)
 
 **11.1.**  The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
 
@@ -140,7 +140,7 @@
 
 **11.3.**  The user can scroll through listings based upon their searched terms. 
 
-# **12.0.**  Edit Profile Screen Requirements
+# **12.0.**  Edit Profile Screen Requirements (NEW - Needs Design page)
 
 **12.1.**  The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
 

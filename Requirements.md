@@ -122,7 +122,7 @@
 
 **9.7.**  The user can navigate to the Edit Profile screen by clicking "Edit Profile".
 
-# **10.0.**  Modify Listing Screen Requirements (NEW - Needs Design Page)
+# **10.0.**  Modify Listing Screen Requirements (NEW - Not in PoC)
 
 **10.1.**  The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
 
@@ -130,7 +130,7 @@
 
 **10.3.**  The user can modify the tags assigned to their current listing.
 
-# **11.0.**  Search Listing Screen Requirements (NEW - Needs Design Page)
+# **11.0.**  Search Listing Screen Requirements (NEW - Not in PoC)
 
 **11.1.**  The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
 

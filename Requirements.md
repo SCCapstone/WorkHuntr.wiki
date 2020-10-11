@@ -140,7 +140,7 @@
 
 **11.3.**  The user can scroll through listings based upon their searched terms. 
 
-# **12.0.**  Edit Profile Screen Requirements (NEW - Needs Design page)
+# **12.0.**  [Edit Profile Screen](https://github.com/SCCapstone/GiantNerds/blob/master/EditProfile.png) Requirements
 
 **12.1.**  The user can navigate to the other core screens, Current Listings, Profile, Inbox, and Progress Tracker, by clicking their respective buttons on the navigation bar at the top.
 

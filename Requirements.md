@@ -112,17 +112,15 @@
 
 **9.2.**  The user can view the profile of themselves or others.
 
-**9.3.**  The user can modify only their own profile page. 
+**9.3.**  The user can choose to make their profile public or private.
 
-**9.4.**  The user can choose to make their profile public or private.
+**9.4.**  The user can upload updated resumes.
 
-**9.5.**  The user can upload updated resumes.
+**9.5.**   The user can link to outside websites, such as GitHub, to show off their previous work.
 
-**9.6.**   The user can link to outside websites, such as GitHub, to show off their previous work.
+**9.6.**  The user can view feedback from those they have previously worked with on WorkHuntr.
 
-**9.7.**  The user can view feedback from those they have previously worked with on WorkHuntr.
-
-**9.8.**  The user can navigate to the Edit Profile screen by clicking "Edit Profile".
+**9.7.**  The user can navigate to the Edit Profile screen by clicking "Edit Profile".
 
 # **10.0.**  Modify Listing Screen Requirements (NEW - Needs Design page)
 
@@ -148,4 +146,6 @@
 
 **12.3.**  The user can upload an image to their profile page. 
 
-**12.4.**  The user can save changes to their profile. 
+**12.4.**  The user can save changes to their profile.
+
+**12.5.**  The user can modify only their own profile page.

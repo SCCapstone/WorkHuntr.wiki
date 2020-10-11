@@ -15,3 +15,6 @@ Meet up with the group to discuss any changes that need to be made with the scre
 
 # Week of Sept. 28 - oct. 2:
 Meet up with the group to discuss what need to be done in the upcoming week and plan for the research and requirement milestone.
+
+# Week of Oct. 5 - 9: 
+Work on the research milestone. When it was time for group meeting, we sat down and work together to create the requirement wiki. After, we figure out what which of those will be use for our proof of concept demo at the end of the year.

@@ -1,3 +1,5 @@
+Week of October 5 - Completed Research Milestone: https://github.com/SCCapstone/m3-tbollman. Worked with team to complete requirements milestone and post issues for Proof of Concept to Github.
+
 Week of September 28 - I did nothing for the project this week.
 
 Week of September 21 - This week I finished the design on the Current Listings and Progress Tracking pages. 

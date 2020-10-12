@@ -1,7 +1,7 @@
 **Personal Log Information**  
 
 **10/3/20 - 10/9/20**  
-I participated in weekly group meeting via discord, worked on requirements with the group, completed a modify listing and create listing screen, created a polls application and a portfolio application using Django tutorials, researched Chaussette and Circus to accompany the Django framework  
+I participated in weekly group meeting via discord, worked on requirements with the group, completed a modify listing and create listing screen, created a polls application and a portfolio application using Django tutorials, researched Bootstrap, Chaussette, and Circus to accompany the Django framework  
 
 **9/26/20 - 10/2/20**  
 I participated in weekly group meeting via discord, we decided on how we were going to split the requirements, I started on the requirements documented and completed requirements for the Dashboard screen, I started on Django tutorial and made a mock web application, I began research on common Python libraries for web app development

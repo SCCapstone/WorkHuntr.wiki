@@ -21,7 +21,15 @@ Shown above is the dashboard screen for the workHuntr website.  The dashboard co
 # Current Listings
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Current%20Jobs.png)
 
-The current listings screen can be navigated to by clicking its respective button on the dashboard or on the navigation bar at the top. On the current listings screen, a user can view other listings that are in need of help under "Hunted" and bid to work on them. They can also post, modify, and remove projects that they need help with under "Hunting" and view completed projects under "Completed". Under completed projects, a user can "Review" finished projects where they will be taken to the payment screen for the respective project.
+The current listings screen can be navigated to by clicking its respective button on the dashboard or on the navigation bar at the top. On the current listings screen, a user can view other listings that are in need of help under "Hunted" and bid to work on them. They can also post, modify, and remove projects that they need help with under "Hunting" and view completed projects under "Completed". Under completed projects, a user can "Review" finished projects where they will be taken to the payment screen for the respective project.  
+
+# Create Listings
+
+![](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Listing.png)
+
+
+# Modify Listings
+![](https://github.com/SCCapstone/GiantNerds/blob/master/Modify%20Listing.png)
 
 # Payment
 ![](https://github.com/SCCapstone/GiantNerds/blob/master/Payment.png)

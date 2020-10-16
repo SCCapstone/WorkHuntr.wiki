@@ -66,7 +66,7 @@ Our web application will be developed as a multipage application.
 * Work Sample URL: The link to the user's sample work hosted on GitHub, Google Drive, Dropbox, etc.
 * Privacy: The user's current privacy setting of their profile (public or private)
 * Employer Comments: The comments left by previous employers of the user
-* Profile Image URL: 
+* Profile Image URL: The link to the user's current profile image
 
 ## Listings (click here for table)
 Listing ID:

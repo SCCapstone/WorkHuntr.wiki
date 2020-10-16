@@ -1,5 +1,5 @@
 # SPA or Traditional or Mix
-Our web application will be developed as a multipage application. 
+Our web application will be developed as a traditional application (MPA) where the browser will load entirely new pages. This will create a logical flow between the different views of the web application and will allow for easy queries and navigation (see Profile in URLS) where each page is based on a specific keyword. We are primarily using Django for the development of the application which is a Python traditional-based web application framework.
 
 # URLs to be Implemented
 * Login: [http://www.workhuntr.com/login](https://github.com/SCCapstone/GiantNerds/blob/master/Login.png)
@@ -30,6 +30,7 @@ Our web application will be developed as a multipage application.
 # Views
 * Navigation Bar
 * [Login](https://github.com/SCCapstone/GiantNerds/blob/master/Login.png) Page
+  - 
 * [Forgot Password](https://github.com/SCCapstone/GiantNerds/blob/master/Forgot%20Password.png) Page
 * [Create Account](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Account.png) Page
 * Dashboard Page
@@ -40,23 +41,23 @@ Our web application will be developed as a multipage application.
 * Inbox Page
 * Progress Tracker Page
 * Profile Page
+  - Profile Picture View
+  - Demographic Information View
+  - Work History View
+  - Rating View
 * Edit Profile Page
 
 ## Users (click  here for table)
-* Title: The user's title (Mr., Mrs., Ms.)
+* Title: The user's title (Mr., Mrs., Ms., etc.)
 * Gender: The user's gender (male, female, other, prefer not to say)
 * First Name: The user's first name
 * Last Name: The user's last name
 * Birthdate: The user's birthdate
 * Company: The user's current company or "unemployed"
-* Username: The user's username
+* Email Address: The user's email address
+* Username: The user's unique username
 * Password: The user's hashed password
-* Profile Tag One: The
-* Profile Tag Two: The
-* Profile Tag Three: The
-* Profile Tag Four: The
-* Profile Tag Five: The
-* Profile Tag Six: The
+* Profile Tags: The user's skills
 * Education: The user's current education level
 * Location: The user's location
 * Work History: The user's work history
@@ -68,17 +69,17 @@ Our web application will be developed as a multipage application.
 * Profile Image URL: The link to the user's current profile image
 
 ## Listings (click here for table)
-* Listing ID:
-* Hunter ID:
-* Huntee ID:
-* Listing Title:
-* Tag One:
-* Tag Two:
-* Tag Three:
-* Description:
+* Listing ID: The unique ID of the listing
+* Hunter Username: The username of the user who is working on the project
+* Huntee Username: The username of the user who is looking for help on the project
+* Listing Title: The title of the listing
+* Tag Field: The field tag of the listing (such as business, STEM, etc.)
+* Tag Disciple: The discipline tag of the listing (such as accounting or finance for business, programming or CAD for STEM, etc.)
+* Tag Skills: The skills tag of the listing (such as C++ for programming)
+* Description: The description of the listing
 
 ## Payment (click here for table)
-* Username: The username of the person who is 
+* Username: The username of the person who is paying
 * Card Type: The type of card (Visa, Mastercard, American Express, or Discover)
 * Card Number: The number of the card
 * Name on Card: The name on the card
@@ -87,66 +88,20 @@ Our web application will be developed as a multipage application.
 * CVV: The CVV of the card
 
 ## Inbox (click here for table)
+* Sender Username: The username of the user who sent the message
+* Receiver Username: The username of the user who received the message
+* Message: The contents of the message
+* Message ID: The unique identifier associated with a particular message
 
-## ProgressTracker (click here for table)
+## Progress Tracker (click here for table)
+* Listing ID: The unique ID of the listing (same as in Listings)
+* Current Overall Progress: The current overall work progress of the listing in percent
+* Milestone Names: The list of milestones associated with a project (agreed upon between hunter and huntee)
+* Milestone Name: The current milestone being progressed on
+* Current Milestone Progress: The current progress on the milestone for the listing in percent
+* Last Updated Date: The date the progress tracker was last updated
 
 # Database Schema
 [DatabaseSchema](https://github.com/SCCapstone/GiantNerds/blob/master/DatabseSchema.txt)
 
 # Common Queries (click here for table)
-CREATE TABLE UserAccount(
-	Title VARCHAR(4),
-	Sex VARCHAR(20) NOT NULL,
-	First_Name VARCHAR(20) NOT NULL,
-	Last_Name VARCHAR(20) NOT NULL,
-	Birthdate DATE NOT NULL,
-	Company VARCHAR(40) NOT NULL,
-	Username VARCHAR(15) PRIMARY KEY,
-	Password VARCHAR(15) NOT NULL,
-	ProfileTagOne VARCHAR(20),
-	ProfileTagTwo VARCHAR(20),
-	ProfileTagThree VARCHAR(20),
-	ProfileTagFour VARCHAR(20),
-	ProfileTagFive VARCHAR(20),
-	ProfileTagSix VARCHAR(20),
-	Education VARCHAR(100),
-	Location VARCHAR(30),
-	Work_History VARCHAR(3000),
-	Rating DECIMAL(2,1),
-	ResumeURL VARCHAR(2048),
-	WorkSampleURL VARCHAR(2048),
-	Privacy BOOL,
-	EmployerCommentsURL VARCHAR(2048)
-	ProfileImageURL VARCHAR(2048));
-	
-CREATE TABLE Listings(
-	ListingID INTEGER(15) PRIMARY KEY,
-	HunterID VARCHAR(15),
-	HunteeID VARCHAR(15),
-	ListingTitle VARCHAR(20) NOT NULL,
-	TagOne VARCHAR(10),
-	TagTwo VARCHAR(10),
-	TagThree VARCHAR(10),
-	Description VARCHAR(2000) NOT NULL);
-
-CREATE TABLE Payment(
-	Username VARCHAR(15) NOT NULL,
-	CardType VARCHAR(10) NOT NULL,
-	CardNumber INTEGER(16) NOT NULL,
-	NameOnCard VARCHAR(21) NOT NULL,
-	ExpirationMonth INTEGER(2) NOT NULL,
-	ExpirationYear INTEGER(2) NOT NULL,
-	CVV INTEGER(4) NOT NULL,
-	PRIMARY KEY (CardType, CardNumber));
-
-CREATE TABLE Inbox(
-	SenderUsername VARCHAR(15) NOT NULL,
-	Message VARCHAR(2000),
-	RecivUsername VARCHAR(15) NOT NULL,
-	MessageID INTEGER(15) PRIMARY KEY));
-
-CREATE TABLE ProgressTracker(
-	ListingID INTEGER(12) PRIMARY KEY,
-	CurrentProgress INTEGER(3) NOT NULL,
-	UpdateDate DATE NOT NULL,
-	MilestoneName VARCHAR(30));

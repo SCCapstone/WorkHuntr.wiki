@@ -43,6 +43,10 @@ Our web application will be developed as a multipage application.
 * Edit Profile Page
 
 # Database Schema
+
+[DatabaseSchema](https://github.com/SCCapstone/GiantNerds/blob/master/DatabseSchema.txt)
+
+
 ## Users (click  here for table)
 * Title: The user's title (mr., mrs., ms.)
 * Gender: The user's gender (male, female, other, prefer not to say)

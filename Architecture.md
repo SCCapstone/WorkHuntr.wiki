@@ -42,13 +42,8 @@ Our web application will be developed as a multipage application.
 * Profile Page
 * Edit Profile Page
 
-# Database Schema
-
-[DatabaseSchema](https://github.com/SCCapstone/GiantNerds/blob/master/DatabseSchema.txt)
-
-
 ## Users (click  here for table)
-* Title: The user's title (mr., mrs., ms.)
+* Title: The user's title (Mr., Mrs., Ms.)
 * Gender: The user's gender (male, female, other, prefer not to say)
 * First Name: The user's first name
 * Last Name: The user's last name
@@ -73,27 +68,30 @@ Our web application will be developed as a multipage application.
 * Profile Image URL: The link to the user's current profile image
 
 ## Listings (click here for table)
-Listing ID:
-Hunter ID:
-Huntee ID:
-Listing Title:
-Tag One:
-Tag Two:
-Tag Three:
-Description:
+* Listing ID:
+* Hunter ID:
+* Huntee ID:
+* Listing Title:
+* Tag One:
+* Tag Two:
+* Tag Three:
+* Description:
 
 ## Payment (click here for table)
-Username: The username of the person who is 
-Card Type: The type of card (Visa, Mastercard, American Express, or Discover)
-Card Number: The number of the card
-Name on Card: The name on the card
-Expiration Month: The month of expiration of the card
-Expiration Year: The year of expiration of the card
-CVV: The CVV of the card
+* Username: The username of the person who is 
+* Card Type: The type of card (Visa, Mastercard, American Express, or Discover)
+* Card Number: The number of the card
+* Name on Card: The name on the card
+* Expiration Month: The month of expiration of the card
+* Expiration Year: The year of expiration of the card
+* CVV: The CVV of the card
 
 ## Inbox (click here for table)
 
 ## ProgressTracker (click here for table)
+
+# Database Schema
+[DatabaseSchema](https://github.com/SCCapstone/GiantNerds/blob/master/DatabseSchema.txt)
 
 # Common Queries (click here for table)
 CREATE TABLE UserAccount(
@@ -121,7 +119,6 @@ CREATE TABLE UserAccount(
 	EmployerCommentsURL VARCHAR(2048)
 	ProfileImageURL VARCHAR(2048));
 	
-
 CREATE TABLE Listings(
 	ListingID INTEGER(15) PRIMARY KEY,
 	HunterID VARCHAR(15),

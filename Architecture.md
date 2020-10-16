@@ -30,7 +30,6 @@ Our web application will be developed as a traditional application (MPA) where t
 # Views
 * Navigation Bar
 * [Login](https://github.com/SCCapstone/GiantNerds/blob/master/Login.png) Page
-  - 
 * [Forgot Password](https://github.com/SCCapstone/GiantNerds/blob/master/Forgot%20Password.png) Page
 * [Create Account](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Account.png) Page
 * Dashboard Page
@@ -49,7 +48,7 @@ Our web application will be developed as a traditional application (MPA) where t
 
 # [Database Schema](https://github.com/SCCapstone/GiantNerds/blob/master/database_schema.txt)
 
-## Users (click  here for table)
+### Users (click  here for table)
 * Title: The user's title (Mr., Mrs., Ms., etc.)
 * Gender: The user's gender (male, female, other, prefer not to say)
 * First Name: The user's first name
@@ -70,17 +69,19 @@ Our web application will be developed as a traditional application (MPA) where t
 * Employer Comments: The comments left by previous employers of the user
 * Profile Image URL: The link to the user's current profile image
 
-## Listings (click here for table)
+### Listings (click here for table)
 * Listing ID: The unique ID of the listing
 * Hunter Username: The username of the user who is working on the project
 * Huntee Username: The username of the user who is looking for help on the project
 * Listing Title: The title of the listing
+* Price: The price of the listing
 * Tag Field: The field tag of the listing (such as business, STEM, etc.)
-* Tag Disciple: The discipline tag of the listing (such as accounting or finance for business, programming or CAD for STEM, etc.)
+* Tag Discipline: The discipline tag of the listing (such as accounting or finance for business, programming or CAD for STEM, etc.)
 * Tag Skills: The skills tag of the listing (such as C++ for programming)
 * Description: The description of the listing
+* Completed: The status of a listing (complete or incomplete)
 
-## Payment (click here for table)
+### Payments (click here for table)
 * Username: The username of the person who is paying
 * Card Type: The type of card (Visa, Mastercard, American Express, or Discover)
 * Card Number: The number of the card
@@ -89,13 +90,13 @@ Our web application will be developed as a traditional application (MPA) where t
 * Expiration Year: The year of expiration of the card
 * CVV: The CVV of the card
 
-## Inbox (click here for table)
+### Inbox (click here for table)
 * Sender Username: The username of the user who sent the message
 * Receiver Username: The username of the user who received the message
 * Message: The contents of the message
 * Message ID: The unique identifier associated with a particular message
 
-## Progress Tracker (click here for table)
+### Progress Tracker (click here for table)
 * Listing ID: The unique ID of the listing (same as in Listings)
 * Current Overall Progress: The current overall work progress of the listing in percent
 * Milestone Names: The list of milestones associated with a project (agreed upon between hunter and huntee)
@@ -103,7 +104,23 @@ Our web application will be developed as a traditional application (MPA) where t
 * Current Milestone Progress: The current progress on the milestone for the listing in percent
 * Last Updated Date: The date the progress tracker was last updated
 
-# Database Schema
-[DatabaseSchema](https://github.com/SCCapstone/GiantNerds/blob/master/DatabseSchema.txt)
-
-# Common Queries (click here for table)
+# Common Queries
+* Get Hashed Password: SELECT Password FROM Users WHERE <Provided_Username\>=Username;
+* Get Email Address: SELECT Username, Password FROM Users WHERE <Provided_Email_Address\>=Email_Address;
+* Ensure Username Does Not Exist: SELECT CASE WHEN EXISTS (SELECT * FROM USER WHERE Username = <Provided_Username\>) THEN CAST(1 AS BIT) ELSE CAST(0 AS BIT);
+* Show All Hunted Listings: SELECT * FROM Listings WHERE <Logged_In_Username\>=Hunter_Username;
+* Show All Hunting Listings: SELECT * FROM Listings WHERE <Logged_In_Username\>=Huntee_Username;
+* Show All Completed Listings: SELECT * FROM Listings WHERE <Logged_In_Username\>=Huntee_Username AND Completed=TRUE;
+* Add New Listing: INSERT INTO Listings VALUES (<Listing_ID\>, <Hunter_Username\>, <Huntee_Username\>, <Listing_Title\>, <Price\>, <Tag_Field\>, <Tag_Discipline\>, <Tag_Skills\>, <Description\>, <Completed\>);
+* Delete A Listing: DELETE FROM Listing WHERE Listing_ID=<Provided_Listing_ID\>;
+* Add a New Payment Method: INSERT INTO Payments VALUES (<Username\>, <Card_Type\>, <Card_Number\>, <Name_On_Card\>, <Expiration_Month\>, <Expiration_Year\>, <CVV\>);
+* Show All Saved Payment Methods: SELECT * FROM Payments WHERE <Logged_In_Username\>=Username;
+* Get Title of Completed Listing: SELECT Title FROM Listings WHERE <Provided_Listing_ID\>=Listing_ID AND Completed=True;
+* Get Price of Completed Listing: SELECT Price FROM Listings WHERE <Provided_Listing_ID\>=Listing_ID AND Completed=True;
+* Get Description of Completed Listing: SELECT Description FROM Listings WHERE <Provided_Listing_ID\>=Listing_ID AND Completed=True;
+* Get Sender of a Message: SELECT Sender_Username FROM Inbox WHERE <Logged_In_Username\>=Receiver_Username;
+* Get Contents of a Message: SELECT Message FROM Inbox WHERE <Logged_In_Username\>=Receiver_Username;
+* Show All Current Projects (Hunter Side): SELECT * FROM Listings WHERE <Logged_In_Username\>=Hunter_Username;
+* Get Current Overall Progress of Project: SELECT Current_Overall_Progress FROM Progress_Tracker WHERE <Provided_Listing_Title\> IN (SELECT Listing_Title FROM Listings);
+* Get Last Updated Date: SELECT Last_Updated_Date FROM Progress_Tracker WHERE <Provided_Listing_ID\> IN (SELECT Listing_ID FROM Listings);
+* Get Profile Picture URL: SELECT Profile_Picture_URL FROM Users WHERE <Provided_Username>=Username;

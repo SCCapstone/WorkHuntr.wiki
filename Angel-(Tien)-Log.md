@@ -18,3 +18,6 @@ Meet up with the group to discuss what need to be done in the upcoming week and 
 
 # Week of Oct. 5 - 9: 
 Work on the research milestone. When it was time for group meeting, we sat down and work together to create the requirement wiki. After, we figure out what which of those will be use for our proof of concept demo at the end of the year.
+
+# Week of Oct. 12 - 16:
+get together with team for architecture milestone and discuss game plan for next week source control milestone.

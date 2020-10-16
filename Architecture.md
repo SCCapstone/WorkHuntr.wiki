@@ -43,6 +43,52 @@ Our web application will be developed as a multipage application.
 * Edit Profile Page
 
 # Database Schema
+## Users (click  here for table)
+* Title: The user's title (mr., mrs., ms.)
+* Gender: The user's gender (male, female, other, prefer not to say)
+* First Name: The user's first name
+* Last Name: The user's last name
+* Birthdate: The user's birthdate
+* Company: The user's current company or "unemployed"
+* Username: The user's username
+* Password: The user's hashed password
+* Profile Tag One: The
+* Profile Tag Two: The
+* Profile Tag Three: The
+* Profile Tag Four: The
+* Profile Tag Five: The
+* Profile Tag Six: The
+* Education: The user's current education level
+* Location: The user's location
+* Work History: The user's work history
+* Rating: The user's current rating from previous employers
+* Resume URL: The link to the user's resume hosted on Google Drive, Dropbox, etc.
+* Work Sample URL: The link to the user's sample work hosted on GitHub, Google Drive, Dropbox, etc.
+* Privacy: The user's current privacy setting of their profile (public or private)
+* Employer Comments: The comments left by previous employers of the user
+* Profile Image URL: 
 
+## Listings (click here for table)
+Listing ID:
+Hunter ID:
+Huntee ID:
+Listing Title:
+Tag One:
+Tag Two:
+Tag Three:
+Description:
 
-# Common Queries
+## Payment (click here for table)
+Username: The username of the person who is 
+Card Type: The type of card (Visa, Mastercard, American Express, or Discover)
+Card Number: The number of the card
+Name on Card: The name on the card
+Expiration Month: The month of expiration of the card
+Expiration Year: The year of expiration of the card
+CVV: The CVV of the card
+
+## Inbox (click here for table)
+
+## ProgressTracker (click here for table)
+
+# Common Queries (click here for table)

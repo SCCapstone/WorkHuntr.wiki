@@ -81,7 +81,7 @@ Our web application will be developed as a traditional application (MPA) where t
 * Description: The description of the listing
 * Completed: The status of a listing (complete or incomplete)
 
-### Payments (click here for table)
+### Payments (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/Payments_Table.PNG) for table)
 * Username: The username of the person who is paying
 * Card Type: The type of card (Visa, Mastercard, American Express, or Discover)
 * Card Number: The number of the card
@@ -90,13 +90,13 @@ Our web application will be developed as a traditional application (MPA) where t
 * Expiration Year: The year of expiration of the card
 * CVV: The CVV of the card
 
-### Inbox (click here for table)
+### Inbox (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/Inbox_Table.PNG) for table)
 * Sender Username: The username of the user who sent the message
 * Receiver Username: The username of the user who received the message
 * Message: The contents of the message
 * Message ID: The unique identifier associated with a particular message
 
-### Progress Tracker (click here for table)
+### Progress Tracker (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/Progress_Tracker_Table.PNG) for table)
 * Listing ID: The unique ID of the listing (same as in Listings)
 * Current Overall Progress: The current overall work progress of the listing in percent
 * Milestone Names: The list of milestones associated with a project (agreed upon between hunter and huntee)

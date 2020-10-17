@@ -46,7 +46,7 @@ Our web application will be developed as a traditional application (MPA) where t
   - Rating View
 * Edit Profile Page
 
-# [Database Schema](https://github.com/SCCapstone/GiantNerds/blob/master/database_schema.txt)
+# Database Schema (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/database_schema.txt) for example CREATE TABLE commands)
 
 ### Users (click  here for example table)
 * Title: The user's title (Mr., Mrs., Ms., etc.)

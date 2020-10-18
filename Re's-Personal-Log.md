@@ -19,3 +19,6 @@
 > > > *Week 7 Goals: By Friday have the python/django website ready to go to discuss with group members so we can all submit the research milestone as well as use what we found in the research milestone to prepare for the requirements milestone
 * Week 7: Research Milestone github repo link: https://github.com/SCCapstone/m3-Matthewjre.git
 This week I completed my website that I demonstrated for the research milestone project.
+
+> > > *Week 8 Goals: Slow week this week up until the meeting, so finish working on the extra design images we need for the project and work on the architecture milestone on Friday
+* Week 8: I finished working on the extra design page we needed for the project, and on Friday I started working on the database schema for the architecture milestone when was then used by the group for when we met to finish the milestone.

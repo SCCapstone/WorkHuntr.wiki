@@ -1,5 +1,8 @@
 **Personal Log Information**  
 
+**10/10/20 - 10/16/20**  
+Continuation of Django and Python tutorials and participation in the Friday group meetings to complete the Architecture milestone.
+
 **10/3/20 - 10/9/20**  
 I participated in weekly group meeting via discord, worked on requirements with the group, completed a modify listing and create listing screen, created a polls application and a portfolio application using Django tutorials, researched Bootstrap, Chaussette, and Circus to accompany the Django framework  
 

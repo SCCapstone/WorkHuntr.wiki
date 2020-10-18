@@ -1,3 +1,6 @@
+# October 16th
+I typed up most of the Architecture wiki page, created example tables for the last three database schemas, and wrote our common SQL queries with Timothy.
+
 # October 9th
 I completed my Research milestone ([repo](https://github.com/SCCapstone/m3-noahshaw11)) and wrote the first half of the requirements in the Requirements wiki page with the group. I created issues for the PoC requirements listed under **1.  Login Screen Requirements**.
 

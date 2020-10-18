@@ -28,23 +28,43 @@ Our web application will be developed as a traditional application (MPA) where t
   - /<username\>: Display the edit profile screen for the user matching the given username
 
 # Views
-* Navigation Bar
+* Navigation Bar (Header)
+  - Visual as a top bar for all views in webpage
 * [Login](https://github.com/SCCapstone/GiantNerds/blob/master/Login.png) Page
+  - User uses authetucation to access their personal profile and projects
 * [Forgot Password](https://github.com/SCCapstone/GiantNerds/blob/master/Forgot%20Password.png) Page
+  -
 * [Create Account](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Account.png) Page
-* Dashboard Page
-* Current Listings Page
-* Create Listings Page
-* Modify Listings Page
-* Payment Page
-* Inbox Page
-* Progress Tracker Page
-* Profile Page
+  -
+* [Dashboard](https://github.com/SCCapstone/GiantNerds/blob/master/Dashboard.png) Page (Menu)
+  -
+* [Current Listings](https://github.com/SCCapstone/GiantNerds/blob/master/Current%20Jobs.png) Page
+  - Hunted view
+    - List of projects that the user is currently working on
+  - Project description view
+    - Link to Progress Tracker view
+  - Hunting view
+    - List of projects that was posted by the user
+    - Link to Modify Listings view 
+  - Completed view
+    - List of projects completed 
+* [Create Listings](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Listing.png) Page
+  - 
+* [Modify Listings](https://github.com/SCCapstone/GiantNerds/blob/master/Modify%20Listing.png) Page
+  -
+* [Payment](https://github.com/SCCapstone/GiantNerds/blob/master/Payment.png) Page
+  -
+* [Inbox](https://github.com/SCCapstone/GiantNerds/blob/master/Inbox.png) Page
+  -
+* [Progress Tracker](https://github.com/SCCapstone/GiantNerds/blob/master/Progress%20Tracker.png) Page
+  -
+* [Profile](https://github.com/SCCapstone/GiantNerds/blob/master/Profile.png) Page
   - Profile Picture View
   - Demographic Information View
   - Work History View
   - Rating View
-* Edit Profile Page
+* [Edit Profile](https://github.com/SCCapstone/GiantNerds/blob/master/EditProfile.png) Page
+  - Fill-in 
 
 # Database Schema (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/database_schema.txt) for example CREATE TABLE commands)
 

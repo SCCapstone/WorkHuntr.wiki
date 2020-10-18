@@ -31,13 +31,15 @@ Our web application will be developed as a traditional application (MPA) where t
 * Navigation Bar (Header)
   - Visual as a top bar for all views in webpage
 * [Login](https://github.com/SCCapstone/GiantNerds/blob/master/Login.png) Page
-  - User uses authetucation to access their personal profile and projects
+  - User uses authentication to access their personal profile and projects, this will grant them more access to more content like listing and profiles
+  - Access to more content on the navigation bar that won't automatically 
+  - Can link to forgot password and create account view
 * [Forgot Password](https://github.com/SCCapstone/GiantNerds/blob/master/Forgot%20Password.png) Page
-  -
+  - User enter email to go through a email confirmation progress to access their account
 * [Create Account](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Account.png) Page
-  -
+  - User enter information that will be use to gather all their personal projects and information when needed
 * [Dashboard](https://github.com/SCCapstone/GiantNerds/blob/master/Dashboard.png) Page (Menu)
-  -
+  - Link to profile, inbox, current jobs, and progress tracker views
 * [Current Listings](https://github.com/SCCapstone/GiantNerds/blob/master/Current%20Jobs.png) Page
   - Hunted view
     - List of projects that the user is currently working on
@@ -49,22 +51,30 @@ Our web application will be developed as a traditional application (MPA) where t
   - Completed view
     - List of projects completed 
 * [Create Listings](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Listing.png) Page
-  - 
+  - Fill require information to be publish for people to search 
 * [Modify Listings](https://github.com/SCCapstone/GiantNerds/blob/master/Modify%20Listing.png) Page
-  -
+  - Replace information that was previously enter to be update in the public listing
 * [Payment](https://github.com/SCCapstone/GiantNerds/blob/master/Payment.png) Page
-  -
+  - Payment information view
+    - Card information required
+  - Save payment view
+    - List of saved and past card method that can be used again
+  - Invoice view
+    - Summary of what being charge with subtotal and tax included
 * [Inbox](https://github.com/SCCapstone/GiantNerds/blob/master/Inbox.png) Page
-  -
+  - Overall Message view
+    - listed view of all messages between the user and others
+  - Individual message view
+    - history of message between user and there individual conversation with other user
 * [Progress Tracker](https://github.com/SCCapstone/GiantNerds/blob/master/Progress%20Tracker.png) Page
-  -
+  - Current project tracker will a content of a bar that begin to be fill with green when progress has been logged
 * [Profile](https://github.com/SCCapstone/GiantNerds/blob/master/Profile.png) Page
   - Profile Picture View
   - Demographic Information View
   - Work History View
   - Rating View
 * [Edit Profile](https://github.com/SCCapstone/GiantNerds/blob/master/EditProfile.png) Page
-  - Fill-in 
+  - Fill-in new information on previously provided information to be updated for the others to see
 
 # Database Schema (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/database_schema.txt) for example CREATE TABLE commands)
 

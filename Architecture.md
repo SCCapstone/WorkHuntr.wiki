@@ -1,5 +1,5 @@
 # SPA or Traditional or Mix
-Our web application will be developed as a traditional application (MPA) where the browser will load entirely new pages. This will create a logical flow between the different views of the web application and will allow for easy queries and navigation (see Profile in URLS) where each page is based on a specific keyword. We are primarily using Django for the development of the application which is a Python traditional-based web application framework.
+Our web application will be developed as a traditional application (MPA) where the browser will load entirely new pages. This will create a logical flow between the different views of the web application and will allow for easy queries and navigation (see Profile in URLS for an example of the easy and logical navigation between the URL layers) where each page is based on a specific keyword. We are primarily using Django for the development of the application which is a Python traditional-based web application framework.
 
 # URLs to be Implemented
 * Login: [http://www.workhuntr.com/login](https://github.com/SCCapstone/GiantNerds/blob/master/Login.png)
@@ -8,7 +8,7 @@ Our web application will be developed as a traditional application (MPA) where t
 * Dashboard: [http://www.workhuntr.com/dashboard](https://github.com/SCCapstone/GiantNerds/blob/master/Dashboard.png)
 * Current Listings: [http://www.workhuntr.com/current_listings](https://github.com/SCCapstone/GiantNerds/blob/master/Current%20Jobs.png)
   - /search?q=<query\>
-    - <query\>: Can be a string of characters or hex code for special characters
+    - <query\>: Can be a string of characters or hex code for special characters matching the title of a current listing
 * Create Listings: [http://www.workhuntr.com/create_listings](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Listing.png)
 * Modify Listings: [http://www.workhuntr.com/modify_listings](https://github.com/SCCapstone/GiantNerds/blob/master/Modify%20Listing.png)
   - /<project_name>: Display the modify listing screen for the project matching the given project name
@@ -16,7 +16,7 @@ Our web application will be developed as a traditional application (MPA) where t
   - /<project_name>: Display the payment screen for the project matching the given project name
 * Inbox: [http://www.workhuntr.com/inbox](https://github.com/SCCapstone/GiantNerds/blob/master/Inbox.png)
   - /search?q=<query\>: Query the inbox
-    - <query\>: Can be a string of characters (including digits) or hex code for special characters
+    - <query\>: Can be a string of characters (including digits) or hex code for special characters matching the name of a user or the contents of a message
 * Progress Tracker: [http://www.workhuntr.com/progress_tracker](https://github.com/SCCapstone/GiantNerds/blob/master/Progress%20Tracker.png)
   - /<project_name>: Display the progress tracker for the project matching the given project name
 * Profile: [http://www.workhuntr.com/profile](https://github.com/SCCapstone/GiantNerds/blob/master/Profile.png)
@@ -29,56 +29,59 @@ Our web application will be developed as a traditional application (MPA) where t
 
 # Views
 * Navigation Bar (Header)
-  - Visual as a top bar for all views in webpage
-* [Login](https://github.com/SCCapstone/GiantNerds/blob/master/Login.png) Page
-  - User uses authentication to access their personal profile and projects, this will grant them more access to more content like listing and profiles
-  - Access to more content on the navigation bar that won't automatically 
+  - Visual top navigation bar for all pages of the web app
+* [Login](https://github.com/SCCapstone/GiantNerds/blob/master/Login.png) Page (Input)
+  - User uses authentication to access their personal profile and projects, this will grant them more access to more content like listings and profiles
+  - Access to more content on the navigation bar
   - Can link to forgot password and create account view
-* [Forgot Password](https://github.com/SCCapstone/GiantNerds/blob/master/Forgot%20Password.png) Page
-  - User enter email to go through a email confirmation progress to access their account
-* [Create Account](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Account.png) Page
-  - User enter information that will be use to gather all their personal projects and information when needed
+* [Forgot Password](https://github.com/SCCapstone/GiantNerds/blob/master/Forgot%20Password.png) Page (Input)
+  - User enters their email which will go through an email confirmation process to access their account
+* [Create Account](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Account.png) Page (Input)
+  - User enters their information that will be used to gather all their personal projects and information when needed
 * [Dashboard](https://github.com/SCCapstone/GiantNerds/blob/master/Dashboard.png) Page (Menu)
   - Link to profile, inbox, current jobs, and progress tracker views
-* [Current Listings](https://github.com/SCCapstone/GiantNerds/blob/master/Current%20Jobs.png) Page
+* [Current Listings](https://github.com/SCCapstone/GiantNerds/blob/master/Current%20Jobs.png) Page (Content)
   - Hunted view
     - List of projects that the user is currently working on
-  - Project description view
-    - Link to Progress Tracker view
   - Hunting view
     - List of projects that was posted by the user
     - Link to Modify Listings view 
   - Completed view
     - List of projects completed 
-* [Create Listings](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Listing.png) Page
-  - Fill require information to be publish for people to search 
-* [Modify Listings](https://github.com/SCCapstone/GiantNerds/blob/master/Modify%20Listing.png) Page
-  - Replace information that was previously enter to be update in the public listing
-* [Payment](https://github.com/SCCapstone/GiantNerds/blob/master/Payment.png) Page
+* [Create Listings](https://github.com/SCCapstone/GiantNerds/blob/master/Create%20Listing.png) Page (Input)
+  - Fill in the required information to publish a listing for people to search 
+* [Modify Listings](https://github.com/SCCapstone/GiantNerds/blob/master/Modify%20Listing.png) Page (Input)
+  - Replace information that was previously entered to be updated in the public listing
+* [Payment](https://github.com/SCCapstone/GiantNerds/blob/master/Payment.png) Page (Input/Content)
   - Payment information view
     - Card information required
-  - Save payment view
-    - List of saved and past card method that can be used again
+  - Saved payment view
+    - List of saved and past card methods that can be used again
   - Invoice view
-    - Summary of what being charge with subtotal and tax included
-* [Inbox](https://github.com/SCCapstone/GiantNerds/blob/master/Inbox.png) Page
-  - Overall Message view
-    - listed view of all messages between the user and others
+    - Summary of what is being charged with subtotal and tax included
+* [Inbox](https://github.com/SCCapstone/GiantNerds/blob/master/Inbox.png) Page (Input/Content)
+  - Overall message view
+    - Listed view of all messages between the user and others in conversation form
   - Individual message view
-    - history of message between user and there individual conversation with other user
-* [Progress Tracker](https://github.com/SCCapstone/GiantNerds/blob/master/Progress%20Tracker.png) Page
-  - Current project tracker will a content of a bar that begin to be fill with green when progress has been logged
-* [Profile](https://github.com/SCCapstone/GiantNerds/blob/master/Profile.png) Page
-  - Profile Picture View
-  - Demographic Information View
-  - Work History View
-  - Rating View
-* [Edit Profile](https://github.com/SCCapstone/GiantNerds/blob/master/EditProfile.png) Page
-  - Fill-in new information on previously provided information to be updated for the others to see
+    - History of messages between the user and their individual conversation with other users
+* [Progress Tracker](https://github.com/SCCapstone/GiantNerds/blob/master/Progress%20Tracker.png) Page (Input/Content)
+  - Current project tracker that will fill the content of a bar with green when progress has been logged for a project
+* [Profile](https://github.com/SCCapstone/GiantNerds/blob/master/Profile.png) Page (Content)
+  - Profile picture view
+    - A profile picture of the user
+  - Demographic information view
+    - The user's location and other demographic information they wish to provide
+  - Work history view
+    - The work history of the user
+  - Rating view
+    - The user's previous work history
+* [Edit Profile](https://github.com/SCCapstone/GiantNerds/blob/master/EditProfile.png) Page (Input)
+  - Fill in new information on previously provided information to be updated for the others to see
 
-# Database Schema (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/database_schema.txt) for example CREATE TABLE commands)
+# Database Schema (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/database_schema.txt) for example CREATE TABLE commands to see data types)
 
 ### Users (click  here for example table)
+The Users table will store the information that users provide when they make their account and is later used to populate their profile page.
 * Title: The user's title (Mr., Mrs., Ms., etc.)
 * Gender: The user's gender (male, female, other, prefer not to say)
 * First Name: The user's first name
@@ -100,6 +103,7 @@ Our web application will be developed as a traditional application (MPA) where t
 * Profile Image URL: The link to the user's current profile image
 
 ### Listings (click here for example table)
+The Listings table will store the information of each listing which will be used primarily to populate the Current Listings page.
 * Listing ID: The unique ID of the listing
 * Hunter Username: The username of the user who is working on the project
 * Huntee Username: The username of the user who is looking for help on the project
@@ -112,6 +116,7 @@ Our web application will be developed as a traditional application (MPA) where t
 * Completed: The status of a listing (complete or incomplete)
 
 ### Payments (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/Payments_Table.PNG) for example table)
+The Payments table will store the saved payment methods that each user has used to pay for different projects so that they can use them again to pay for future projects.
 * Username: The username of the person who is paying
 * Card Type: The type of card (Visa, Mastercard, American Express, or Discover)
 * Card Number: The number of the card
@@ -121,12 +126,14 @@ Our web application will be developed as a traditional application (MPA) where t
 * CVV: The CVV of the card
 
 ### Inbox (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/Inbox_Table.PNG) for example table)
+The Inbox table will store the messages between various users which will be used to populate the Inbox page for the users.
 * Sender Username: The username of the user who sent the message
 * Receiver Username: The username of the user who received the message
 * Message: The contents of the message
 * Message ID: The unique identifier associated with a particular message
 
 ### Progress Tracker (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/Progress_Tracker_Table.PNG) for example table)
+The Progress Tracker table will store the current overall and current milestone progress of each project which will be used to populate the Progress Tracker page.
 * Listing ID: The unique ID of the listing (same as in Listings)
 * Current Overall Progress: The current overall work progress of the listing in percent
 * Milestone Names: The list of milestones associated with a project (agreed upon between hunter and huntee)

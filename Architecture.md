@@ -80,7 +80,7 @@ Our web application will be developed as a traditional application (MPA) where t
 
 # Database Schema (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/database_schema.txt) for example CREATE TABLE commands to see data types)
 
-### Users (click  here for example table)
+### Users (click  [here](https://github.com/SCCapstone/GiantNerds/blob/master/Users_Table.JPG) for example table)
 The Users table will store the information that users provide when they make their account and is later used to populate their profile page.
 * Title: The user's title (Mr., Mrs., Ms., etc.)
 * Gender: The user's gender (male, female, other, prefer not to say)
@@ -102,7 +102,7 @@ The Users table will store the information that users provide when they make the
 * Employer Comments: The comments left by previous employers of the user
 * Profile Image URL: The link to the user's current profile image
 
-### Listings (click here for example table)
+### Listings (click [here](https://github.com/SCCapstone/GiantNerds/blob/master/Listing_Table.JPG) for example table)
 The Listings table will store the information of each listing which will be used primarily to populate the Current Listings page.
 * Listing ID: The unique ID of the listing
 * Hunter Username: The username of the user who is working on the project

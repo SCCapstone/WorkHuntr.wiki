@@ -1,3 +1,5 @@
+Week of October 19 - This week I worked with the group on getting the base project setup. I then setup my local repository and pulled from Github. I ensured I could build the project. I then modified the HTML pages, and pushed my changes to Github. I then merged the changes into the master branch. 
+
 Week of October 12 - Worked on finding out how and where we can deploy our webapp. Worked with @matthewjre and @noahshaw11 to create the database schema for our webapp. 
 
 Week of October 5 - Completed Research Milestone: https://github.com/SCCapstone/m3-tbollman. Worked with team to complete requirements milestone and post issues for Proof of Concept to Github.

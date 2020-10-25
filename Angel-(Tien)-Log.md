@@ -20,4 +20,7 @@ Meet up with the group to discuss what need to be done in the upcoming week and 
 Work on the research milestone. When it was time for group meeting, we sat down and work together to create the requirement wiki. After, we figure out what which of those will be use for our proof of concept demo at the end of the year.
 
 # Week of Oct. 12 - 16:
-get together with team for architecture milestone and discuss game plan for next week source control milestone.
+Get together with team for architecture milestone and discuss game plan for next week source control milestone.
+
+# Week of Oct. 19 - 23:
+Get together with the group, to test the django created by Noah to see if we all had it working on all our device. Ran into some problem with the virtual machine so switch to window and get pyCharm with git to get the Django environment to work. Help with the readme for the source control milestone. Add a view for the land page for the Django environment so that when user initial click on the IP it would show something instead of an error page of no land page. Ran into a merge conflict with Tim but resolve it. 

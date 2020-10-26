@@ -1,3 +1,6 @@
+# October 25th
+I laid the initial framework for our web app and programmed the navigation between the different pages so that the rest of the group could easily complete their Source Control Milestone. Then, I updated the README.md and resolved a merge conflict.
+
 # October 16th
 I typed up most of the Architecture wiki page, created example tables for the last three database schemas, and wrote our common SQL queries with Timothy.
 

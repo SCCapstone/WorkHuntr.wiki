@@ -22,3 +22,6 @@ This week I completed my website that I demonstrated for the research milestone 
 
 > > > *Week 8 Goals: Slow week this week up until the meeting, so finish working on the extra design images we need for the project and work on the architecture milestone on Friday
 * Week 8: I finished working on the extra design page we needed for the project, and on Friday I started working on the database schema for the architecture milestone when was then used by the group for when we met to finish the milestone.
+
+> > > *Week 9 Goals: Another slow week, so keep ear if there's anything I need to add or edit
+* Week 9: I made some changes to our code so that I could test all the github functionality that we needed. I also wrote the README for our project.

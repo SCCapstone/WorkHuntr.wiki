@@ -1,4 +1,7 @@
-# October 25th
+# October 30th
+
+
+# October 23rd
 I laid the initial framework for our web app and programmed the navigation between the different pages so that the rest of the group could easily complete their Source Control Milestone. Then, I updated the README.md and resolved a merge conflict.
 
 # October 16th

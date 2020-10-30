@@ -1,5 +1,3 @@
-Identify any ethical issues raised by your software. For example:
-
 ### Are users’ privacy expectations met by your software?
 The user's privacy expectations are met by our software by only requiring personal information that is needed to functionally run the app. Our app will explicitly state what information is used for what and allow users to hide personal information that they wish to hide.
 

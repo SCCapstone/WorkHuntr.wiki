@@ -1,6 +1,6 @@
 **Personal Log Information**  
 
-**10/17/20 - 10/23/20**
+**10/17/20 - 10/23/20**  
 Participated in Friday group meeting, made modifications to group project via GitHub, merged test branch locally from master.
 
 **10/10/20 - 10/16/20**  

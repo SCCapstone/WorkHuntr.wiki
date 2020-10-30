@@ -1,5 +1,8 @@
 **Personal Log Information**  
 
+**10/17/20 - 10/23/20**
+Participated in Friday group meeting, made modifications to group project via GitHub, merged test branch locally from master.
+
 **10/10/20 - 10/16/20**  
 Continuation of Django and Python tutorials and participation in the Friday group meetings to complete the Architecture milestone.
 

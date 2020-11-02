@@ -1,5 +1,5 @@
 # October 30th
-
+I wrote the Ethical Issues wiki page for this week's milestone and reviewed the wiki pages for the other issues. I also created a requirements.txt file for our project and updated the README to reflect this.
 
 # October 23rd
 I laid the initial framework for our web app and programmed the navigation between the different pages so that the rest of the group could easily complete their Source Control Milestone. Then, I updated the README.md and resolved a merge conflict.

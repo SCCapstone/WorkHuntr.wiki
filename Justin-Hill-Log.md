@@ -1,5 +1,8 @@
 **Personal Log Information**  
 
+**10/24/20 - 10/30/20** 
+Participated in Friday group meeting, contributed to creation and completion of security, legal, and ethical issues wiki pages.
+
 **10/17/20 - 10/23/20**  
 Participated in Friday group meeting, made modifications to group project via GitHub, merged test branch locally from master.
 

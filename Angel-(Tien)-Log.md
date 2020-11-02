@@ -24,3 +24,6 @@ Get together with team for architecture milestone and discuss game plan for next
 
 # Week of Oct. 19 - 23:
 Get together with the group, to test the django created by Noah to see if we all had it working on all our device. Ran into some problem with the virtual machine so switch to window and get pyCharm with git to get the Django environment to work. Help with the readme for the source control milestone. Add a view for the land page for the Django environment so that when user initial click on the IP it would show something instead of an error page of no land page. Ran into a merge conflict with Tim but resolve it. 
+
+# Week of Oct. 26 - 30:
+Join the group meeting to help contribute to the milestone for the week, continue to looking into Django.

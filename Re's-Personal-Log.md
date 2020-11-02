@@ -25,3 +25,6 @@ This week I completed my website that I demonstrated for the research milestone 
 
 > > > *Week 9 Goals: Another slow week, so keep ear if there's anything I need to add or edit
 * Week 9: I made some changes to our code so that I could test all the github functionality that we needed. I also wrote the README for our project.
+
+> > > *Week 10 Goals: no real goal for this week, just be ready to meet on Friday and finish the milestone due Sunday
+* Week 10: I went back into our code to test the other functionality such as creating branches and trying to merge them and resolve any issues that comes up. I also worked in a private repo to practice this material more since I didn't want to make massive changes to the project repo. On Friday I met with the group and discussed the material for the milestone and I wrote the security concerns into the wiki on GitHub. Assignments for who does what for the project soon to come.

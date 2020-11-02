@@ -1,3 +1,5 @@
+Week of October 26 - I did nothing for the project this week.
+
 Week of October 19 - This week I worked with the group on getting the base project setup. I then setup my local repository and pulled from Github. I ensured I could build the project. I then modified the HTML pages, and pushed my changes to Github. I then merged the changes into the master branch. 
 
 Week of October 12 - Worked on finding out how and where we can deploy our webapp. Worked with @matthewjre and @noahshaw11 to create the database schema for our webapp. 

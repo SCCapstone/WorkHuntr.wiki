@@ -1,3 +1,6 @@
+# November 6th
+I went through the PoC issues and assigned them to team members that preferred to work on them.
+
 # October 30th
 I wrote the Ethical Issues wiki page for this week's milestone and reviewed the wiki pages for the other issues. I also created a requirements.txt file for our project and updated the README to reflect this.
 

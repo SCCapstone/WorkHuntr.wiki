@@ -27,3 +27,6 @@ Get together with the group, to test the django created by Noah to see if we all
 
 # Week of Oct. 26 - 30:
 Join the group meeting to help contribute to the milestone for the week, continue to looking into Django.
+
+# Week of Nov. 2 - 6:
+Got together with the group to decide who would do what with the Proof of Concept milestone.

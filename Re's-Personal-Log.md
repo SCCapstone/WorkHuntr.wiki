@@ -28,3 +28,8 @@ This week I completed my website that I demonstrated for the research milestone 
 
 > > > *Week 10 Goals: no real goal for this week, just be ready to meet on Friday and finish the milestone due Sunday
 * Week 10: I went back into our code to test the other functionality such as creating branches and trying to merge them and resolve any issues that comes up. I also worked in a private repo to practice this material more since I didn't want to make massive changes to the project repo. On Friday I met with the group and discussed the material for the milestone and I wrote the security concerns into the wiki on GitHub. Assignments for who does what for the project soon to come.
+
+> > > *Week 11 Goals: assign who does what at the Friday meeting and prepare to get started on development.
+* Week 11: I met with the group and decided I would work on developing user account creation and the login screen. Other than that it was a slower week.
+
+> > > *Week 12 Goals: Get to work researching how to go about creating user profiles for a django webpage. If possible, begin working on our actual project.

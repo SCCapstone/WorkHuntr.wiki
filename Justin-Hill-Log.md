@@ -21,13 +21,13 @@ I participated in weekly group meeting via discord, worked on requirements with 
 **9/26/20 - 10/2/20**  
 I participated in weekly group meeting via discord, we decided on how we were going to split the requirements, I started on the requirements documented and completed requirements for the Dashboard screen, I started on Django tutorial and made a mock web application, I began research on common Python libraries for web app development
 
-**9/19/20 - 9/25/20**
+**9/19/20 - 9/25/20**  
 I participated in weekly group meeting via discord, I completed the dashboard screen for the design milestone using Justinmind, I uploaded the dashboard screen to GitHub Design Wiki page in repository, I completed the dashboard summary on the Design Wiki page in repository, worked on Python self-development
 
-**9/12/20 - 9/18/20**
+**9/12/20 - 9/18/20**  
 Participated in group meeting, helped to decide on color scheme for application screens, downloaded prototype application Justinmind, watched Justinmind tutorials to become more familiar with the application, assigned dashboard screen for Design Milestone
 
-**9/5/20 - 9/11/20**
+**9/5/20 - 9/11/20**  
 Participated in group meeting, completed persona Christina Smith, uploaded completed task to GitHub
 
 **8/28/20 - 9/4/20**

@@ -33,3 +33,4 @@ This week I completed my website that I demonstrated for the research milestone 
 * Week 11: I met with the group and decided I would work on developing user account creation and the login screen. Other than that it was a slower week.
 
 > > > *Week 12 Goals: Get to work researching how to go about creating user profiles for a django webpage. If possible, begin working on our actual project.
+* Week 12: I was ill from Saturday to Wednesday morning, so I haven't really gotten anything done this week. Friday's meeting was just a general check in with the group as we get the PoC done.

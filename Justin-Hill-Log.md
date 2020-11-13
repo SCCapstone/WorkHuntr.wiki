@@ -1,5 +1,11 @@
 **Personal Log Information**  
 
+**11/7/20 - 11/13/20**  
+Participated in Friday group meeting
+
+**10/31/20 - 11/6/20**  
+Participated in Friday group meeting, assigned each group member a portion of the project as a group, researched Django forms for job listing portion of the web application.
+
 **10/24/20 - 10/30/20**   
 Participated in Friday group meeting, contributed to creation and completion of security, legal, and ethical issues wiki pages.
 

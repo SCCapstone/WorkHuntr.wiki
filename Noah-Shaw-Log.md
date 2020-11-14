@@ -1,3 +1,6 @@
+# November 13th
+I created an initial HTML and CSS template for use in our web app. I created functionality to create user accounts, login to user accounts, and view/edit user profiles.
+
 # November 6th
 I went through the PoC issues and assigned them to team members that preferred to work on them.
 

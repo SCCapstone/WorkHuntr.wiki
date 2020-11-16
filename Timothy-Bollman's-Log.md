@@ -1,3 +1,7 @@
+Week of October 9 - This week I began to work on the the Listings page issues due as part of the proof of concept. 
+
+Week of October 2 - This week I discussed with the group assignments for the Proof of Concept.
+
 Week of October 26 - I did nothing for the project this week.
 
 Week of October 19 - This week I worked with the group on getting the base project setup. I then setup my local repository and pulled from Github. I ensured I could build the project. I then modified the HTML pages, and pushed my changes to Github. I then merged the changes into the master branch. 

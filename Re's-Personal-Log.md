@@ -34,3 +34,5 @@ This week I completed my website that I demonstrated for the research milestone 
 
 > > > *Week 12 Goals: Get to work researching how to go about creating user profiles for a django webpage. If possible, begin working on our actual project.
 * Week 12: I was ill from Saturday to Wednesday morning, so I haven't really gotten anything done this week. Friday's meeting was just a general check in with the group as we get the PoC done.
+> > > *Week 13 Goals: get as much done as possible on the issues I was assigned to
+* Week 13: I've got the form accepting all the things I was supposed to add (names, titles, gender, etc.) but they wont save to the database, which results in a not null constraint error. On Friday, I'll discuss this progress with the rest of the group.

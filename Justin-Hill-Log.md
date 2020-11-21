@@ -1,5 +1,8 @@
 **Personal Log Information**  
 
+**11/14/20 -11/21/20**  
+Participated in Friday group meeting, coded listings feature for project in listings branch, pushed to github
+
 **11/7/20 - 11/13/20**  
 Participated in Friday group meeting
 

@@ -34,5 +34,9 @@ This week I completed my website that I demonstrated for the research milestone 
 
 > > > *Week 12 Goals: Get to work researching how to go about creating user profiles for a django webpage. If possible, begin working on our actual project.
 * Week 12: I was ill from Saturday to Wednesday morning, so I haven't really gotten anything done this week. Friday's meeting was just a general check in with the group as we get the PoC done.
+
 > > > *Week 13 Goals: get as much done as possible on the issues I was assigned to
 * Week 13: I've got the form accepting all the things I was supposed to add (names, titles, gender, etc.) but they wont save to the database, which results in a not null constraint error. On Friday, I'll discuss this progress with the rest of the group.
+
+> > > *Week 14 Goals: Attempt to resolve the issue with the database not saving the information from the create account form. Also, find a way to edit the password requirements since the standard Django password is not secure enough for our website.
+* Week 14: Noah was able to identify the problem and resolve the issue from week 13 and commit/push the fix to github from my branch. I still haven't had the issue resolved on my local end, even after a pull from the master, so I need to identify where my specific issue is coming from. I have a suspicion it is coming from the database file itself. I was also able to update the password requirements to require uppercase, lowercase, and numbers so that issue 3.9 is satisfied. The changes aren't pushed yet, but are committed on my branch.

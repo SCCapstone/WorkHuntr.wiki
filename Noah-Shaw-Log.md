@@ -1,3 +1,6 @@
+# November 27th
+I added functionality where users can upload resumes and provide a website linking to a portfolio of their work. I then added functionality where users can make their profile private and search for other users' (public) profiles. Lastly, I touched up the HTML and CSS with more changes and touch-ups to come as we finish the PoC.
+
 # November 20th
 I added more user information fields on the create account page and fixed saving the inputted information. Then, I added functionality display this new information on the profile page.
 

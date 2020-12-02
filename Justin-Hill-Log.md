@@ -1,6 +1,9 @@
 **Personal Log Information**  
 
-**11/14/20 -11/21/20**  
+***11/21/20 - 11/27/20**  
+Participated in Friday group meeting, coordinated with group mate to continue working on listings feature, started working on Listings branch which was rebased from listings branch, pushed commits to github
+
+**11/14/20 - 11/20/20**  
 Participated in Friday group meeting, worked on listings feature for project in listings branch, pushed to github
 
 **11/7/20 - 11/13/20**  

@@ -40,3 +40,6 @@ This week I completed my website that I demonstrated for the research milestone 
 
 > > > *Week 14 Goals: Attempt to resolve the issue with the database not saving the information from the create account form. Also, find a way to edit the password requirements since the standard Django password is not secure enough for our website.
 * Week 14: Noah was able to identify the problem and resolve the issue from week 13 and commit/push the fix to github from my branch. I still haven't had the issue resolved on my local end, even after a pull from the master, so I need to identify where my specific issue is coming from. I have a suspicion it is coming from the database file itself. I was also able to update the password requirements to require uppercase, lowercase, and numbers so that issue 3.9 is satisfied. The changes aren't pushed yet, but are committed on my branch.
+
+> > > *Week 15 Goals: Everything that I was assigned to complete for the PoC is complete. I need to go through and search for bugs by basically limit testing all the functionality of the website. These bugs need to be brought up when I meet with the group on Thursday.
+* Week 15: I found a few bugs with the profile creation and profile editing. On Thursday we meet as a group and I listed all the bug I found and we worked on resolving them on the deployed website.

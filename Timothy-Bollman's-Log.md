@@ -1,3 +1,5 @@
+Week of November 30 - Completed work on Listings Issues for POC with Justin Hill. Worked with team to fix any bugs and test our POC. Deployed the web application to AWS lightsail. 
+
 Week of November 23 - Continued working on listings tasks for proof of concept and prepared to finalize POC for demo.
 
 Week of November 16 - I did nothing for the project this week.

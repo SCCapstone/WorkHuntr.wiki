@@ -1,6 +1,9 @@
 **Personal Log Information**  
 
-***11/21/20 - 11/27/20**  
+**11/27/20 - 12/3/20**. 
+Finished up listings portion with other group members for POC completion, contributed in debug meeting, and helped with POC demo construction 
+
+**11/21/20 - 11/27/20**  
 Participated in Friday group meeting, coordinated with group mate to continue working on listings feature, started working on Listings branch which was rebased from listings branch, pushed commits to github
 
 **11/14/20 - 11/20/20**  

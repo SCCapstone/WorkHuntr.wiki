@@ -1,3 +1,6 @@
+# December 4th
+I worked with Timothy and Justin on finding the bugs in their code that was preventing the listings they were creating from saving to the database. Then, I discussed with Angel how we would like to beautify the profile page of the application before submission. Many of these features are still to come next semester. Finally, I worked with Timothy on deploying the web application to the internet and discussed with Re and the others what we would like to say in the demo video.
+
 # November 27th
 I added functionality where users can upload resumes and provide a website linking to a portfolio of their work. I then added functionality where users can make their profile private and search for other users' (public) profiles. Lastly, I touched up the HTML and CSS with more changes and touch-ups to come as we finish the PoC.
 

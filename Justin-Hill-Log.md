@@ -1,6 +1,6 @@
 **Personal Log Information**  
 
-**11/27/20 - 12/3/20**. 
+**11/27/20 - 12/3/20**.   
 Finished up listings portion with other group members for POC completion, contributed in debug meeting, and helped with POC demo construction 
 
 **11/21/20 - 11/27/20**  

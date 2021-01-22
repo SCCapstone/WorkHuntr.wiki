@@ -1,3 +1,9 @@
+# January 22nd
+I added more Beta milestones and reviewed the other issues that were added by the rest of the group. I also discussed with the group how we were planning on completing the testing milestone.
+
+# January 15th
+I did not contribute to the project during this week.
+
 # December 4th
 I worked with Timothy and Justin on finding the bugs in their code that was preventing the listings they were creating from saving to the database. Then, I discussed with Angel how we would like to beautify the profile page of the application before submission. Many of these features are still to come next semester. Finally, I worked with Timothy on deploying the web application to the internet and discussed with Re and the others what we would like to say in the demo video.
 

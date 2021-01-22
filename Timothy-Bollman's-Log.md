@@ -1,3 +1,7 @@
+Week of January 18 - Worked on adding issues for beta implementation and began working on unit tests.
+
+Week of January 11 - Met with group to discuss beta issues and initial milestones for upcoming semesters.
+
 Week of November 30 - Completed work on Listings Issues for POC with Justin Hill. Worked with team to fix any bugs and test our POC. Deployed the web application to AWS lightsail. 
 
 Week of November 23 - Continued working on listings tasks for proof of concept and prepared to finalize POC for demo.

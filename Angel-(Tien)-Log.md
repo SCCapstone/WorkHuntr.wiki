@@ -35,7 +35,7 @@ Got together with the group to decide who would do what with the Proof of Concep
 I did not contribute to the project during this week.
 
 # Week of Nov. 16 - 20:
-Began working with Noah to add the functionality of comments section to the hunter's profile.
+Began working with Noah to add the functionality of comments section to the hunter's profile. Also, begin looking into the HTML file to see begin planning that changes need to be made to help overall look.
 
 # Week of Nov. 23 - 27:
 Complete the functionality of comments section to the hunter's profile. Help fix little bug with the navigation bar and profile. Began to make the profile screen more appealing.

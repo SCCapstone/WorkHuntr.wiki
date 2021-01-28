@@ -37,14 +37,14 @@ I did not contribute to the project during this week.
 # Week of Nov. 16 - 20:
 Began working with Noah to add the functionality of comments section to the hunter's profile.
 
-#Week of Nov. 23 - 27:
+# Week of Nov. 23 - 27:
 Complete the functionality of comments section to the hunter's profile. Help fix little bug with the navigation bar and profile. Began to make the profile screen more appealing.
 
-#Week of Nov. 30 - Dec. 4:
+# Week of Nov. 30 - Dec. 4:
 Added little detail to the comments section, found some bugs and collaborate with Noah to add more stricter condition for the comment function. Finish off the appeal of the comment section.
 
-#Week of Jan. 11 - 15:
+# Week of Jan. 11 - 15:
 Got together with the group to discussed the beta milestone that will be added.
 
-#Week of Jan. 18 - 22:
+# Week of Jan. 18 - 22:
 Got together with the group to discussed who will do what with the beta release. 

@@ -43,3 +43,10 @@ This week I completed my website that I demonstrated for the research milestone 
 
 > > > *Week 15 Goals: Everything that I was assigned to complete for the PoC is complete. I need to go through and search for bugs by basically limit testing all the functionality of the website. These bugs need to be brought up when I meet with the group on Thursday.
 * Week 15: I found a few bugs with the profile creation and profile editing. On Thursday we meet as a group and I listed all the bug I found and we worked on resolving them on the deployed website. I also unfortunately volunteered to make the PoC video, so I recorded that Friday morning and had it up on YouTube by 4.
+
+----------------------------------------SECOND SEMESTER--------------------------------------------------
+
+> > > *Week of Sunday the 17th goals. Have all the issues for the beta posted by the 25th
+* Week of the Sunday the 17th: I added some of the issues for the beta and on Friday we met again and discussed the testing milestone and also discussed potentially what everyone will be doing for the beta. It was discussed that I will likely be working on the design with Angel and just helping out when it is needed
+
+> > > *Week of Sunday the 24th goals: I volunteered to do the testing milestone, so I need to get that done this week.

@@ -1,6 +1,30 @@
-**Personal Log Information**  
+**Personal Log Information** 
 
-**11/27/20 - 12/3/20**.   
+**1/19/21-1/26/20**  
+Completed payment issues for beta, researched Python Unit Testing, participated in weekly meeting
+
+**1/11/21-1/18/21**  
+Researched Django messages and Django payments, participated in weekly meeting
+
+**1/8/21 - 1/14/21**  
+Participated in weekly meeting, divided up tasks for beta milestone
+
+**1/1/21 - 1/7/21**  
+Nothing to report
+
+**12/25/20 - 12/31/20**  
+Nothing to report
+
+**12/18/20 - 12/24/20**  
+Nothing to report
+
+**12/11/20 - 12/17/20**
+Nothing to report
+
+**12/4/20 - 12/10/20** 
+Nothing to report
+
+**11/27/20 - 12/3/20**   
 Finished up listings portion with other group members for POC completion, contributed in debug meeting, and helped with POC demo construction 
 
 **11/21/20 - 11/27/20**  

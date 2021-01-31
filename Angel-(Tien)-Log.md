@@ -48,3 +48,6 @@ Got together with the group to discussed the beta milestone that will be added.
 
 # Week of Jan. 18 - 22:
 Got together with the group to discussed who will do what with the beta release. 
+
+# Week of Jan 25 - 29:
+Discussed with the group on how to improve the testing done by Re. Assigned people to their issue for the beta release. 

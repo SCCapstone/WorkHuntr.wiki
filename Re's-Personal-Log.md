@@ -50,3 +50,4 @@ This week I completed my website that I demonstrated for the research milestone 
 * Week of the Sunday the 17th: I added some of the issues for the beta and on Friday we met again and discussed the testing milestone and also discussed potentially what everyone will be doing for the beta. It was discussed that I will likely be working on the design with Angel and just helping out when it is needed
 
 > > > *Week of Sunday the 24th goals: I volunteered to do the testing milestone, so I need to get that done this week.
+* Week of Sunday the 24th: I wrote up the required tests needed for the testing milestone. This also means I got a good bit of practice using selenium and Django's unittest module. I might need to go back in a fix them depending on if the compatibility of different OSs is going to be an issue.

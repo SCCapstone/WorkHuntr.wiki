@@ -1,5 +1,8 @@
 **Personal Log Information** 
 
+**1/27/20-2/5/20**  
+
+
 **1/19/21-1/26/20**  
 Completed payment issues for beta, researched Python Unit Testing, participated in weekly meeting
 

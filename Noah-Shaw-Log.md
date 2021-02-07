@@ -1,3 +1,9 @@
+# February 5th
+I met with the group to briefly run over the issues and assigned tasking before we begin our code sprint. I have not started writing code for the beta release yet.
+
+# January 29th
+I added more Beta issues and edited existing ones. I then assigned the issues to different group members based on preference. I also reviewed the submissions for the testing milestone, made minor changes, and tested functionality.
+
 # January 22nd
 I added more Beta milestones and reviewed the other issues that were added by the rest of the group. I also discussed with the group how we were planning on completing the testing milestone.
 

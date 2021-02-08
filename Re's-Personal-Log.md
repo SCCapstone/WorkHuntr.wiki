@@ -51,3 +51,6 @@ This week I completed my website that I demonstrated for the research milestone 
 
 > > > *Week of Sunday the 24th goals: I volunteered to do the testing milestone, so I need to get that done this week.
 * Week of Sunday the 24th: I wrote up the required tests needed for the testing milestone. This also means I got a good bit of practice using selenium and Django's unittest module. I might need to go back in a fix them depending on if the compatibility of different OSs is going to be an issue.
+
+> > > *Week of Sunday the 31st goals: It's a slow week, so I probably wont do a whole lot until we meet again on Friday
+* Week of Sunday the 31st: We met as a group on friday and discussed not meeting again until the beta is due. until that point I'll be working on the dashboard of the website and the other things I was assigned to do.

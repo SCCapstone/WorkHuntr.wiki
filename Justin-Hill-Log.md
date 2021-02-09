@@ -1,7 +1,7 @@
 **Personal Log Information** 
 
 **1/27/20-2/5/20**  
-
+Worked on providing a gateway from completed listings to payment screen, participated in weekly meeting
 
 **1/19/21-1/26/20**  
 Completed payment issues for beta, researched Python Unit Testing, participated in weekly meeting

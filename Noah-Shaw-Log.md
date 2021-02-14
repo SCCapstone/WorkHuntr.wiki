@@ -1,3 +1,6 @@
+# February 12th
+I have completed the initial implementation of the user messaging system. I am looking to optimize it and add a bit more features like message deletion and preview. I also need to design an appropriate inbox and conversation page.
+
 # February 5th
 I met with the group to briefly run over the issues and assigned tasking before we begin our code sprint. I have not started writing code for the beta release yet.
 

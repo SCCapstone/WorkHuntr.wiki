@@ -1,3 +1,9 @@
+Week of February 8 - Began working on beta implementation issues; primarily the progress the tracker.
+
+Week of February 1 - I did nothing for the project this week.
+
+Week of January 25 - I did nothing for the project this week.
+
 Week of January 18 - Worked on adding issues for beta implementation and began working on unit tests.
 
 Week of January 11 - Met with group to discuss beta issues and initial milestones for upcoming semesters.

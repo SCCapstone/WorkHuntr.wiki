@@ -51,3 +51,8 @@ Got together with the group to discussed who will do what with the beta release.
 
 # Week of Jan 25 - 29:
 Discussed with the group on how to improve the testing done by Re. Assigned people to their issue for the beta release. 
+
+# Week of Feb 1 - 5:
+I did not contribute to the project during this week.
+# Week of Feb 8 - 12:
+Looked into the message, forget password and dashboard and figure out how to design the look of the feature

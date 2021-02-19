@@ -1,3 +1,6 @@
+# February 19th
+I added the ability to delete, preview, and draft messages. For the beta, I only need to design an appropriate inbox and conversation page.
+
 # February 12th
 I have completed the initial implementation of the user messaging system. I am looking to optimize it and add a bit more features like message deletion and preview. I also need to design an appropriate inbox and conversation page.
 

@@ -1,9 +1,16 @@
 **Personal Log Information** 
 
-**1/27/20-2/5/20**  
+**2/13/21-2/19/21**  
+Created a new table for completed listings eligible for payment, created a form for payments, committed my changes to GitHub
+
+**2/6/20-2/12/21**  
+Attempted to create a payment gateway using the dummy payment method with django-payments and after working on that for hours I discovered there was not enough support for the payment backend.  I started from scratch on a payment form
+
+
+**1/27/21-2/5/21**  
 Worked on providing a gateway from completed listings to payment screen, participated in weekly meeting
 
-**1/19/21-1/26/20**  
+**1/19/21-1/26/21**  
 Completed payment issues for beta, researched Python Unit Testing, participated in weekly meeting
 
 **1/11/21-1/18/21**  

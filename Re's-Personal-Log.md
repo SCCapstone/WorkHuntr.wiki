@@ -57,3 +57,8 @@ This week I completed my website that I demonstrated for the research milestone 
 
 > > > *Week of Sunday the 7th goals: I'll try to get the remember me and forgot password functionality up and running.
 * Week of Sunday the 7th: I wasn't able to get the remember me working, so instead I decided to get the FAQ page added to the website. I was,, however, able to get the forgot password working and all it needs is a better looking page since it uses the Django default
+
+> > > *Week of Sunday the 14th goals: I need to do some research on how to get the remember me working as well as write some tests for other parts of the website.
+* Week of Sunday the 14th: I ended up not having a ton of time to work due to my other classes, so all I got to this week was outlining what kind of tests I'll write and where I'll put them
+
+> > > *Week of Sunday the 21st goals: I need to finish all the issues that were assigned to me: Add extra attributes and remember me. I also need to add those extra tests.

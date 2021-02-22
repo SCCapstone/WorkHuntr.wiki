@@ -54,3 +54,6 @@ This week I completed my website that I demonstrated for the research milestone 
 
 > > > *Week of Sunday the 31st goals: It's a slow week, so I probably wont do a whole lot until we meet again on Friday
 * Week of Sunday the 31st: We met as a group on friday and discussed not meeting again until the beta is due. until that point I'll be working on the dashboard of the website and the other things I was assigned to do.
+
+> > > *Week of Sunday the 7th goals: I'll try to get the remember me and forgot password functionality up and running.
+* Week of Sunday the 7th: I wasn't able to get the remember me working, so instead I decided to get the FAQ page added to the website. I was,, however, able to get the forgot password working and all it needs is a better looking page since it uses the Django default

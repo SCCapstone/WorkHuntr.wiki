@@ -54,5 +54,9 @@ Discussed with the group on how to improve the testing done by Re. Assigned peop
 
 # Week of Feb 1 - 5:
 I did not contribute to the project during this week.
+
 # Week of Feb 8 - 12:
 Looked into the message, forget password and dashboard and figure out how to design the look of the feature
+
+# Week of Feb 15 - 19:
+started working on the mouseover function of account type.

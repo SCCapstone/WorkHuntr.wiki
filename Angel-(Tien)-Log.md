@@ -61,5 +61,5 @@ Looked into the message, forget password and dashboard and figure out how to des
 # Week of Feb 15 - 19:
 started working on the mouseover function of account type.
 
-#Week of Feb 22 - 26:
+# Week of Feb 22 - 26:
 Worked and complete, dashboard functions and implemented overall design to all html files.

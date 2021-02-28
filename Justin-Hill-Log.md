@@ -1,7 +1,11 @@
 **Personal Log Information** 
 
+
+**2/20/21-2/26/21** 
+Completed receipt view, updated listings functionality, pushed changes to Github
+
 **2/13/21-2/19/21**  
-Created a new table for completed listings eligible for payment, created a form for payments, committed my changes to GitHub
+Created a new table for completed listings eligible for payment, created a form for payments, pushed changes to Github
 
 **2/6/20-2/12/21**  
 Attempted to create a payment gateway using the dummy payment method with django-payments and after working on that for hours I discovered there was not enough support for the payment backend.  I started from scratch on a payment form

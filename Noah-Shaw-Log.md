@@ -1,5 +1,5 @@
 # February 26th
-This week I primarily spent ironing out bugs in both my code and in others. I also discussed potential front-end design options with Angel and helped Timothy with his progress tracker. Finally, I worked with Timothy on deploying the web app.
+I primarily spent this week ironing out bugs in both my code and in others. I also discussed potential front-end design options with Angel and helped Timothy with his progress tracker. Finally, I worked with Timothy on deploying the web app.
 
 # February 19th
 I added the ability to delete, preview, and draft messages. For the beta, I only need to design an appropriate inbox and conversation page.

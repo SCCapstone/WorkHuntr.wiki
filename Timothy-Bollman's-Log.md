@@ -1,3 +1,7 @@
+Week of February 22 - I completed Listings system rework, progress tracker page, and listing search system.
+
+Week of February 15 - I did nothing for the project this week.
+
 Week of February 8 - Began working on beta implementation issues; primarily the progress the tracker.
 
 Week of February 1 - I did nothing for the project this week.

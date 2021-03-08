@@ -63,3 +63,6 @@ started working on the mouseover function of account type.
 
 # Week of Feb 22 - 26:
 Worked and complete, dashboard functions and implemented overall design to all html files.
+
+# Week of Mar 1 - 5:
+I did not contribute to the project during this week.

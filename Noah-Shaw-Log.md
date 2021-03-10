@@ -1,3 +1,6 @@
+# March 5th
+I did not contribute to the project this week.
+
 # February 26th
 I primarily spent this week ironing out bugs in both my code and in others. I also discussed potential front-end design options with Angel and helped Timothy with his progress tracker. Finally, I worked with Timothy on deploying the web app.
 

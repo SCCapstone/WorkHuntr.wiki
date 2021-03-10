@@ -64,4 +64,9 @@ This week I completed my website that I demonstrated for the research milestone 
 > > > *Week of Sunday the 21st goals: I need to finish all the issues that were assigned to me: Add extra attributes and remember me. I also need to add those extra tests.
 * Week of Sunday the 21st: I finally got the remember me working and I was able to finish all of my other assignments. We met on friday and made sure that everything was ready for the beta release.
 
+--March
+
 > > > *Week of Sunday the 28th goals: Since the beta is done, there's not a whole lot to do this week. If I get anything done at all, It'll be designing more tests.
+* Week of Sunday the 28th: Slow week with the beta being done. We didn't even meet this week as a group.
+
+> > > *Week of Sunday the 7th goals: We will likely meet as a group to discuss what needs to be done for the RC1 milestone as well as what kinds of tests we need to write over the next few weeks.

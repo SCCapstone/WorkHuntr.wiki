@@ -1,3 +1,6 @@
+# March 12th
+I met with the group to discuss the features we would like to implement for RC1. Then, I assigned issues to myself and others.
+
 # March 5th
 I did not contribute to the project this week.
 

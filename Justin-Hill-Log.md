@@ -6,8 +6,7 @@ Participated in weekly group meeting, divided up issues for RC1 milestone, resea
 **2/27/21-3/6/21**  
 Participated in weekly group meeting, finalized Beta release with group
 
-
-**2/20/21-2/26/21** 
+**2/20/21-2/26/21**  
 Completed receipt view, updated listings functionality, pushed changes to Github
 
 **2/13/21-2/19/21**  

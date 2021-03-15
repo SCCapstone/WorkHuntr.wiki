@@ -70,3 +70,6 @@ This week I completed my website that I demonstrated for the research milestone 
 * Week of Sunday the 28th: Slow week with the beta being done. We didn't even meet this week as a group.
 
 > > > *Week of Sunday the 7th goals: We will likely meet as a group to discuss what needs to be done for the RC1 milestone as well as what kinds of tests we need to write over the next few weeks.
+* Week of Sunday the 7th: We met as a group on Friday and discussed what everyone would do for the next milestone. I was assigned to write the tests for the website
+
+> > > *Week of Sunday the 14th goals: I'll try to start writing some of the unit tests for the website, but with midterms it might just be theorizing where the tests will go.

@@ -66,3 +66,6 @@ Worked and complete, dashboard functions and implemented overall design to all h
 
 # Week of Mar 1 - 5:
 I did not contribute to the project during this week.
+
+# Week of Mar 8 - 12:
+Got together with group discussed about Beta milestone, talk through bonus feature and game plan for the remaining milestone. Talk about new issue to add for RC1 milestone, mainly about progress tracker and profile fixes. Help figure out who in the group is doing what for the upcoming milestone.

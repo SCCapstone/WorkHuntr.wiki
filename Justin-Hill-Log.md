@@ -1,5 +1,11 @@
 **Personal Log Information** 
 
+**3/7/21-3/13/21** 
+Participated in weekly group meeting, divided up issues for RC1 milestone, researched possible features to add to web application
+
+**2/27/21-3/6/21** 
+Participated in weekly group meeting, finalized Beta release with group
+
 
 **2/20/21-2/26/21** 
 Completed receipt view, updated listings functionality, pushed changes to Github

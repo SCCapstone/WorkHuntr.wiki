@@ -1,7 +1,7 @@
 **Personal Log Information** 
 
 **3/14/21-3/20/21**  
-Completed assigned RC1 issues
+Completed assigned issues
 
 **3/7/21-3/13/21**  
 Participated in weekly group meeting, divided up issues for RC1 milestone, researched possible features to add to web application

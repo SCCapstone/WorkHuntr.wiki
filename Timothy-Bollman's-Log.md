@@ -1,3 +1,9 @@
+Week of March 15 - I began looking over the new issues and working on ways to implement the custom milestones. 
+
+Week of March 8 - I did nothing for the project this week.
+
+Week of March 1 - I met with group to discuss bugs and next steps for project.
+
 Week of February 22 - I completed Listings system rework, progress tracker page, and listing search system.
 
 Week of February 15 - I did nothing for the project this week.

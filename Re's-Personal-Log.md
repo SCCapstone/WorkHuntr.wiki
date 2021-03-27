@@ -73,3 +73,7 @@ This week I completed my website that I demonstrated for the research milestone 
 * Week of Sunday the 7th: We met as a group on Friday and discussed what everyone would do for the next milestone. I was assigned to write the tests for the website
 
 > > > *Week of Sunday the 14th goals: I'll try to start writing some of the unit tests for the website, but with midterms it might just be theorizing where the tests will go.
+* Week of Sunday the 14th: With midterms, I didn't get a chance to get started on the tests, so it's something that'll have to wait until next week.
+
+> > > *Week of Sunday the 21st goals: I need to get these tests written, so I'll have that done hopefully by Friday for when we meet as a group
+* Week of Sunday the 21st: I got the unit tests written and uploaded, but there's a few issues with the UI Tests. our 2FA gets in the way so I'll have to find a work around for this issue.

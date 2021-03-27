@@ -1,3 +1,6 @@
+# March 26th
+I added two-factor authentication capability to the web app and moved the navigation bar to be accessible on every page. I also helped the group debug their build issues.
+
 # March 19th
 I did not contribute to the project this week due to several job interviews and technical assessments. I will begin working on my issues next week.
 

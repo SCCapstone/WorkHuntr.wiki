@@ -1,5 +1,8 @@
 **Personal Log Information** 
 
+**3/21/21-3/27/21**  
+Participated in weekly meeting, went through web application with team members looking for bugs
+
 **3/14/21-3/20/21**  
 Completed assigned issues
 

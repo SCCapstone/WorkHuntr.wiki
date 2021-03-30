@@ -69,3 +69,9 @@ I did not contribute to the project during this week.
 
 # Week of Mar 8 - 12:
 Got together with group discussed about Beta milestone, talk through bonus feature and game plan for the remaining milestone. Talk about new issue to add for RC1 milestone, mainly about progress tracker and profile fixes. Help figure out who in the group is doing what for the upcoming milestone.
+
+# Week of Mar 15 - 19:
+Complete and close issue #88 and #89. Which was hiding the resume and comment section of profile hidden when the content is empty for viewer.
+
+# Week of Mar 22 - 26:
+Work on remaining last assigned issue. Fixed migration problem on local branch.

@@ -1,3 +1,5 @@
+Week of March 22 - Working on implementing milestone rework.
+
 Week of March 15 - I began looking over the new issues and working on ways to implement the custom milestones. 
 
 Week of March 8 - I did nothing for the project this week.

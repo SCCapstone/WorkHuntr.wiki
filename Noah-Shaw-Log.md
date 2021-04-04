@@ -1,3 +1,6 @@
+# April 2nd
+I continued to try to implement HTTPS on our webserver (Amazon Lightsail) with no success. I also helped Timothy with the redesign of the milestone system for our listings.
+
 # March 26th
 I added two-factor authentication capability to the web app and moved the navigation bar to be accessible on every page. I also helped the group debug their build issues.
 

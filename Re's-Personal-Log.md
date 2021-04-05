@@ -83,3 +83,6 @@ This week I completed my website that I demonstrated for the research milestone 
 > > > *Week of Sunday the 28th goals: Use the 2FA work through to finish writing up the UI Tests I wanted for the RC1 milestone. I want to test the profile creation, profile editing, and listing creation.
 
 * Week of Sunday the 28th: I was able to get all the tests written I wanted, but it will needs refining before the the final milestone is due. Not only do I need a few more, specifically for messaging, payment, and accepting listings, but I still want to try and figure out how to properly use selenium and Gmail together. I did learn that other email providers like Yahoo or Outlook aren't any better for this process.
+
+--------APRIL--------
+> > > *Week of Sunday the 4th goals: with the RC1 milestone out of the way, we'll probably meet as a group on friday and discuss the peer review milestone we have coming up.

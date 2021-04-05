@@ -1,3 +1,5 @@
+Week of March 29 - Continued to Work on milestone rework and worked with Noah to try to implement HTTPS.
+
 Week of March 22 - Working on implementing milestone rework.
 
 Week of March 15 - I began looking over the new issues and working on ways to implement the custom milestones. 

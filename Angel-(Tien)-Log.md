@@ -75,3 +75,9 @@ Complete and close issue #88 and #89. Which was hiding the resume and comment se
 
 # Week of Mar 22 - 26:
 Work on remaining last assigned issue. Fixed migration problem on local branch.
+
+# Week of Mar 29 - Apr 2:
+Finish the remaining last assigned issue.
+
+# Week Apr 5 - 9:
+Get with Justin to go through the assigned group web app.

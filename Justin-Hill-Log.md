@@ -1,5 +1,11 @@
 **Personal Log Information** 
 
+**4/4/21-4/10/21**  
+Fixed bugs assigned in issues, started testing EZBag for QA milestone, generated issues for EZBag
+
+**3/28/21-4/3/21**  
+Completed assigned issues, created a print button on the receipt.html template, fixed minor issues
+
 **3/21/21-3/27/21**  
 Participated in weekly meeting, went through web application with team members looking for bugs
 

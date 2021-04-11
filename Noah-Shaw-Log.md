@@ -1,3 +1,6 @@
+# April 9th
+I resolved several issues including validating that only the correct users were able to access particular URLs and a notification icon for unread messages. While resolving these bugs, I also refactored and formatted the code base some. I am now starting to test the EZBag app.
+
 # April 2nd
 I continued to try to implement HTTPS on our webserver (Amazon Lightsail) with no success. I also helped Timothy with the redesign of the milestone system for our listings.
 

@@ -85,4 +85,8 @@ This week I completed my website that I demonstrated for the research milestone 
 * Week of Sunday the 28th: I was able to get all the tests written I wanted, but it will needs refining before the the final milestone is due. Not only do I need a few more, specifically for messaging, payment, and accepting listings, but I still want to try and figure out how to properly use selenium and Gmail together. I did learn that other email providers like Yahoo or Outlook aren't any better for this process.
 
 --------APRIL--------
-> > > *Week of Sunday the 4th goals: with the RC1 milestone out of the way, we'll probably meet as a group on friday and discuss the peer review milestone we have coming up.
+> > > *Week of Sunday the 4th goals: with the RC1 milestone out of the way, we'll probably meet as a group on Friday and discuss the peer review milestone we have coming up.
+
+* Week of Sunday the 4th: We ended up not meeting so we just worked through some of the issue that were posted from the other group. I was also really busy with some of my other work and then got ill, so I didn't get a chance to work on the other UI tests.
+
+> > > *Week of Sunday the 11th goals: I'll try to get a few more UI tests done, especially for the messaging system as well as try to polish up some of the older tests to also test some of the new functionality we've added.

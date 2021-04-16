@@ -1,3 +1,7 @@
+Week of April 12 - Worked with Justin to correct issues on Listings page. Began planning final video demo for listings.
+
+Week of April 5 - Worked through EzBag to look for bugs. 
+
 Week of March 29 - Continued to Work on milestone rework and worked with Noah to try to implement HTTPS.
 
 Week of March 22 - Working on implementing milestone rework.

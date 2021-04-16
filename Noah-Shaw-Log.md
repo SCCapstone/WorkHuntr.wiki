@@ -1,3 +1,6 @@
+# April 16th
+I tested the EZBag app and added several bugs to their GitHub. I met with the group Friday to discuss how we would complete the last few milestones and scheduled a time to record the final demo video.
+
 # April 9th
 I resolved several issues including validating that only the correct users were able to access particular URLs and a notification icon for unread messages. While resolving these bugs, I also refactored and formatted the code base some. I am now starting to test the EZBag app.
 

@@ -1,6 +1,6 @@
 **Personal Log Information** 
 
-**4/11/21-4/17/21** 
+**4/11/21-4/17/21**  
 Participated in weekly meeting, completed peer reviews, tested web app and fixed observed bugs, completed assigned issues
 
 **4/4/21-4/10/21**  

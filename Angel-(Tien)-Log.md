@@ -81,3 +81,6 @@ Finish the remaining last assigned issue.
 
 # Week Apr 5 - 9:
 Get with Justin to go through the assigned group web app.
+
+# Week Apr 12 - 16:
+Implement an edit page for skills and work history for user's profile, where they can add or delete skill or add, modify, or delete work history. Also, implement a modify and delete option for comments as well. Re-design the message alert badge that shows the message not read. Change the design of the message view, where each of the conversations is in its own content box. So, that a content box is a different color to shows where the unread message is coming from.

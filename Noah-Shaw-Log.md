@@ -1,3 +1,6 @@
+# April 23rd
+I worked with Timothy on creating the About page to complete the Website milestone. During this process, I encountered very minor bugs that I fixed.
+
 # April 16th
 I tested the EZBag app and added several bugs to their GitHub. I met with the group Friday to discuss how we would complete the last few milestones and scheduled a time to record the final demo video.
 

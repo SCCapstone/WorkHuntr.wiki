@@ -90,3 +90,7 @@ This week I completed my website that I demonstrated for the research milestone 
 * Week of Sunday the 4th: We ended up not meeting so we just worked through some of the issue that were posted from the other group. I was also really busy with some of my other work and then got ill, so I didn't get a chance to work on the other UI tests.
 
 > > > *Week of Sunday the 11th goals: I'll try to get a few more UI tests done, especially for the messaging system as well as try to polish up some of the older tests to also test some of the new functionality we've added.
+
+*Week of Sunday the 11th: Finals and other major projects got in the way, so while I've written up the plan for what I'm going to test in the new tests and helped patch one or two things on the website, I didn't get a chance to finish writing the tests so I haven't committed the changes.
+
+> > > *Week of Sunday the 18th goals: Noah and Tim are in the process of moving the website to a new host, so I likely wont be able to write the tests this week and expect them to still work when they're done, so I'll be on standby if they need me to help with something, but other than that It's focus on my other classes so I can get this one done in the final week.

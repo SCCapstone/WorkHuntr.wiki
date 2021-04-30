@@ -1,5 +1,8 @@
 **Personal Log Information** 
 
+**4/18/21-4/24/21**  
+Participated in weekly meeting, completed assigned demo video for final release, fixed minor issues for final release
+
 **4/11/21-4/17/21**  
 Participated in weekly meeting, completed peer reviews, tested web app and fixed observed bugs, completed assigned issues
 
